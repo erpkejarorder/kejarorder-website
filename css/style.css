@@ -286,3 +286,6 @@ a{text-decoration:none;color:inherit}
 .erp-role small{color:var(--slate);font-size:13.5px}
 @media(max-width:860px){.erp-gallery{grid-template-columns:1fr}.erp-role{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.erp-role{grid-template-columns:1fr}}
+.erp-laptop{margin-top:28px;background:#fff;border:1px solid #E2E8F0;border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.05);text-align:center}
+.erp-laptop img{width:100%;max-width:960px;height:auto;margin:0 auto;display:block}
+.erp-laptop figcaption{padding:12px 18px 16px;font-size:14px;color:var(--slate)}
