@@ -384,3 +384,53 @@ a{text-decoration:none;color:inherit}
 /* Logo KejarOrder (gambar) */
 .logo-img{width:48px;height:48px;object-fit:contain;flex-shrink:0;border-radius:10px;background:#fff}
 .footer .logo-img{width:52px;height:52px}
+
+/* ===== Palet mengikuti logo KejarOrder ===== */
+:root{
+  --orange:#F88808; --orange-dark:#D96E00; --orange-light:#FFF4E5;
+  --dark:#0A2A6E; --steel:#0E3A94; --slate:#5B6B86; --light:#F3F7FD;
+  --blue:#0848B8; --cyan:#08B8F8;
+  --shadow:0 10px 30px rgba(8,72,184,.12);
+}
+/* Latar kanvas: garis tipis halus di seluruh halaman */
+body{
+  background-color:#fff;
+  background-image:
+    linear-gradient(rgba(8,72,184,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(8,72,184,.07) 1px, transparent 1px);
+  background-size:40px 40px;
+  background-attachment:fixed;
+}
+/* Section terang dibuat transparan agar garis tampak */
+.trusted,.masalah,.erp-shots,.dashboard,.testimoni,.faq,.harga{background-color:transparent}
+.masalah{background:rgba(232,242,255,.82)}
+.dashboard,.testimoni{background:rgba(243,247,253,.88)}
+.navbar{background:rgba(255,255,255,.94)}
+.hero{background:linear-gradient(135deg,rgba(232,242,255,.95) 0%,rgba(214,231,255,.9) 50%,rgba(255,255,255,.6) 100%)}
+.cara-kerja,.cta{background:linear-gradient(135deg,var(--dark) 0%,var(--blue) 100%)}
+.cta{background:linear-gradient(135deg,var(--blue),var(--dark))}
+.cta-form .btn,.btn-primary:hover{background:var(--orange-dark)}
+.cta-form .btn{background:var(--orange)}
+.cta-form .btn:hover{background:var(--orange-dark)}
+.cta-note a{color:#fff}
+.topbar{background:var(--dark)}
+.topbar a,.footer-domain a{color:#FFC978}
+.footer{background:var(--dark)}
+.hero-stats strong,.harga-price .price,.highlight{color:var(--orange)}
+.hero-stats div:first-child strong{color:var(--blue)}
+.harga-card.popular{border-color:var(--orange)}
+.fitur-card:hover,.problem-card:hover{border-color:var(--cyan)}
+.fitur-card.featured{background:var(--dark);border-color:var(--dark)}
+.cara-note{background:rgba(255,255,255,.08)}
+.masalah-cta{background:var(--dark)}
+.faq-q span,.faq-item.open{color:var(--orange)}
+.faq-item.open{border-color:var(--cyan)}
+.step-num{background:var(--orange)}
+.manfaat-card{background:linear-gradient(135deg,#EAF3FF,#D9EAFF)}
+.manfaat-card strong{color:var(--blue)}
+.section-tag{background:#E4F1FF;color:var(--blue)}
+.dm-stat.orange{background:#FFF4E5;color:#8A4B00}
+.dm-stat.blue{background:#E4F1FF;color:var(--blue)}
+.dm-stat.green{background:#E9FBF3;color:#0B6B43}
+.harga-card.popular .pop-badge,.f-badge{background:var(--orange)}
+.wa-float{background:#25D366}
