@@ -308,3 +308,75 @@ a{text-decoration:none;color:inherit}
 .flow span{display:block;font-size:22px;margin-bottom:4px}
 @media(max-width:560px){.flow{grid-template-columns:repeat(2,1fr)}}
 .hero h1{font-size:clamp(36px,4.6vw,54px)}
+
+/* ===== Mobile: halaman lebih ringkas ===== */
+@media(max-width:768px){
+  .container{padding:0 18px}
+  .section{padding:44px 0}
+  .section-head{margin-bottom:28px}
+  .section-head h2{font-size:26px}
+  .section-head p{font-size:15px}
+  .hero{padding:36px 0 44px}
+  .hero h1{font-size:32px}
+  .hero-desc{font-size:16px;margin-bottom:20px}
+  .hero-cta{margin-bottom:20px}
+  .hero-cta .btn{width:100%}
+  .hero-proof{margin-bottom:18px}
+  .hero-stats{gap:14px}
+  .hero-stats strong{font-size:24px}
+  .hero-img-wrap>img{height:200px}
+  .float-card{display:none}
+  .mini-dashboard{display:none}
+  .trusted{display:none}
+  .manfaat{display:none}
+  .problem-grid,.fitur-grid,.testi-grid{gap:12px}
+  .problem-card,.fitur-card,.testi-card{padding:18px}
+  .problem-card p,.fitur-card p{font-size:14px}
+  .p-icon,.f-icon{font-size:28px;margin-bottom:8px}
+  .masalah-cta{margin-top:24px;padding:20px}
+  .masalah-cta p{font-size:16px}
+  .cara-note{padding:18px;margin-top:28px;gap:18px}
+  .cara-note img{height:170px}
+  .cara-note h3{font-size:20px}
+  .step{padding:18px}
+  .step-icon{font-size:30px;margin:6px 0 8px}
+  .step-arrow{display:none}
+  .steps{gap:12px}
+  .dashboard-benefit h3{font-size:20px}
+  .dashboard-benefit ul{gap:9px;margin-bottom:16px}
+  .dashboard-benefit li{font-size:14.5px}
+  .dm-stats{grid-template-columns:repeat(3,1fr);gap:8px}
+  .dm-stat{padding:10px}
+  .dm-stat strong{font-size:20px}
+  .dm-stat span{font-size:11px}
+  .dm-stat small{display:none}
+  .owner-quote{padding:14px}
+  .owner-quote img{width:54px;height:54px}
+  .owner-quote p{font-size:14px}
+  .erp-gallery{gap:14px}
+  .erp-side{display:none}
+  .erp-role{gap:10px;margin-top:20px}
+  .erp-role div{padding:14px}
+  .erp-role span{font-size:24px}
+  .erp-laptop{margin-top:20px}
+  .harga-grid{gap:14px}
+  .harga-single{gap:16px}
+  .harga-card{padding:22px}
+  .harga-main .price{font-size:36px}
+  .harga-story{padding:22px}
+  .harga-story h3{font-size:20px}
+  .harga-story p{font-size:14.5px}
+  .story-points li{font-size:14px}
+  .flow{grid-template-columns:repeat(5,1fr);gap:4px}
+  .flow div{font-size:10px;padding:8px 2px}
+  .flow span{font-size:18px}
+  .harga-note{margin-top:18px;font-size:13.5px}
+  .faq-q{padding:15px 16px;font-size:14.5px}
+  .faq-a p{padding:0 16px 16px;font-size:14px}
+  .cta{padding:48px 0}
+  .cta-box h2{font-size:26px}
+  .cta-box>p{font-size:15px;margin-bottom:20px}
+  .footer{padding:36px 0 0}
+  .footer-grid{gap:20px;padding-bottom:24px}
+  .topbar{font-size:12px;padding:8px 12px}
+}
