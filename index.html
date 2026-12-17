@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KejarOrder — ERP Workshop Bubut & Machining | kejarorder.web.id</title>
+<meta name="description" content="KejarOrder adalah sistem ERP untuk workshop bubut & machining. Catat order, pantau pengerjaan, kelola mesin, stok bahan, dan keuangan dalam satu aplikasi. KejarOrder, ketepatan waktu dalam setiap pesanan.">
+<meta property="og:title" content="KejarOrder — ERP untuk Workshop Bubut & Machining">
+<meta property="og:description" content="Software ERP untuk komputer workshop Anda. Pesanan tertata rapi dan tenggat waktu tidak lagi terlewat. Diakses dari komputer dan HP di jaringan Wi-Fi workshop.">
+<meta property="og:image" content="assets/mesin-bubut-cnc.jpg">
+<meta property="og:url" content="https://kejarorder.web.id">
+<link rel="icon" type="image/jpeg" href="assets/logo-kejarorder.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=4">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <img class="logo-img" src="assets/logo-kejarorder.jpg" alt="Logo KejarOrder">
+      <span class="logo-text">Kejar<span>Order</span><small>kejarorder.web.id</small></span>
+      <span class="solusi-tag">SOLUSI Admin Workshop</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#masalah">Masalah</a>
+      <a href="#fitur">Fitur</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#harga">Harga</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-outline hide-mobile">Login</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="badge">💻 Software ERP untuk Komputer Workshop Bubut & Machining</div>
+      <h1>Tinggalkan Rekap Manual<br>dan Excel.<br><span class="highlight">Pesanan Selesai Tepat Waktu.</span></h1>
+      <p class="hero-desc"><strong>Sekali input PO, semua terintegrasi</strong> — jadwal produksi, surat jalan, invoice, sampai laba &amp; piutang. Pelanggan menanyakan status pesanan? Jawabannya sudah tersedia di layar.</p>
+      <div class="hero-cta">
+        <a href="#cta" class="btn btn-primary btn-lg">🚀 Lihat Harga Sekali Bayar</a>
+        <a href="https://erp.kejarorder.web.id" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">🖥️ Lihat Demo Online</a>
+      </div>
+      <div class="hero-proof">
+        <div class="avatars">
+          <span>👨‍🏭</span><span>👨‍🔧</span><span>👩‍🏭</span><span>🧑‍🏭</span>
+        </div>
+        <p><strong>120+ workshop</strong> sudah pakai KejarOrder<br><span class="stars">★★★★★ 4.9/5 dari pemilik workshop</span></p>
+      </div>
+      <div class="hero-stats">
+        <div><strong data-count="98">0</strong><span>% order tepat waktu</span></div>
+        <div><strong data-count="40">0</strong><span>% lebih cepat selesai</span></div>
+        <div><strong data-count="0">0</strong><span>pesanan terlewat / hilang</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="assets/mesin-bubut-cnc.jpg" alt="Workshop bubut machining modern">
+        <div class="float-card card-1">
+          <span class="float-icon">✅</span>
+          <div><strong>Order #ORD-2841</strong><small>Selesai • Tepat Waktu</small></div>
+        </div>
+        <div class="float-card card-2">
+          <span class="float-icon">⏰</span>
+          <div><strong>Deadline H-2</strong><small>3 order mendesak</small></div>
+        </div>
+      </div>
+      <!-- Mini dashboard mockup -->
+      <div class="mini-dashboard">
+        <div class="md-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="md-title">Dashboard Owner — Hari Ini</span>
+        </div>
+        <div class="md-body">
+          <div class="md-row">
+            <div class="md-item"><span>📥 Order Masuk</span><strong>12</strong></div>
+            <div class="md-item"><span>🔄 Sedang Proses</span><strong>8</strong></div>
+            <div class="md-item"><span>✅ Selesai</span><strong>15</strong></div>
+            <div class="md-item"><span>💰 Omzet</span><strong>Rp 8,4jt</strong></div>
+          </div>
+          <div class="md-progress">
+            <div class="md-progress-head"><span>Mesin Bubut #1 — Shaft Ø50</span><span>75%</span></div>
+            <div class="bar"><div class="fill" style="width:75%"></div></div>
+          </div>
+          <div class="md-progress">
+            <div class="md-progress-head"><span>Mesin Milling #2 — Bracket</span><span>40%</span></div>
+            <div class="bar"><div class="fill orange" style="width:40%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUSTED -->
+<section class="trusted">
+  <div class="container">
+    <p>Dipercaya workshop machining di seluruh Indonesia</p>
+    <div class="trusted-logos">
+      <span>🏭 Workshop Berkah Jaya</span><span>⚙️ Sinar Machining</span><span>🔩 Putra Jaya Bubut</span><span>🛠️ Tiga Saudara Teknik</span><span>⚡ Maju Bersama CNC</span>
+    </div>
+  </div>
+</section>
+
+<!-- MASALAH -->
+<section id="masalah" class="section masalah">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">😩 Mengenali Situasi Ini?</span>
+      <h2>Pesanan Menumpuk, Tenggat Waktu Terkejar-kejar,<br>Pemilik Usaha Kewalahan</h2>
+      <p>Jika pencatatan masih dilakukan di buku, WhatsApp, atau Excel, berikut situasi yang lazim terjadi:</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card"><span class="p-icon">📝</span><h3>Pencatatan Tidak Tertata</h3><p>Pesanan masuk melalui WhatsApp, telepon, dan kunjungan langsung. Sebagian tercatat tidak lengkap.</p></div>
+      <div class="problem-card"><span class="p-icon">⏰</span><h3>Tenggat Terlewat</h3><p>Pelanggan menanyakan status pesanan, dan ternyata pekerjaan belum dimulai. Kepercayaan pelanggan pun menurun.</p></div>
+      <div class="problem-card"><span class="p-icon">🔍</span><h3>Status Tidak Terpantau</h3><p>Mesin mana yang belum digunakan, dan mana yang kelebihan beban? Pemilik harus memantau langsung ke area produksi.</p></div>
+      <div class="problem-card"><span class="p-icon">💸</span><h3>Margin Tidak Terpantau</h3><p>Modal dan laba per pesanan belum jelas. Harga jual ditentukan tanpa perhitungan yang memadai.</p></div>
+      <div class="problem-card"><span class="p-icon">📦</span><h3>Persediaan Bahan Habis</h3><p>Bahan baku habis di tengah proses, pengerjaan terhenti, dan pesanan terlambat.</p></div>
+      <div class="problem-card"><span class="p-icon">📱</span><h3>Komunikasi Tercampur</h3><p>Pelanggan, teknisi, dan pemasok berkomunikasi dalam satu kanal. Pesan penting mudah terlewat.</p></div>
+    </div>
+    <div class="masalah-cta">
+      <p><strong>Solusinya bukan menambah personel, melainkan sistem yang tertata.</strong></p>
+      <a href="#fitur" class="btn btn-primary">Lihat Solusinya ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- FITUR -->
+<section id="fitur" class="section fitur">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">✨ Menu Modul ERP</span>
+      <h2>Isi Sistem KejarOrder<br>Sesuai Menu yang Anda Pakai Sehari-hari</h2>
+      <p>Setiap menu punya fungsi jelas, dari order masuk sampai laporan keuangan.</p>
+    </div>
+    <div class="fitur-grid">
+      <div class="fitur-card featured">
+        <span class="f-icon">📥</span><h3>Penjualan</h3>
+        <ul class="mod-list">
+          <li>Input PO Masuk</li><li>Penawaran &amp; Pajak</li><li>Surat Jalan &amp; Invoice</li><li>Rekap Piutang</li>
+        </ul>
+        <span class="f-badge">Inti Sistem</span>
+      </div>
+      <div class="fitur-card">
+        <span class="f-icon">🗂️</span><h3>Data Master</h3>
+        <ul class="mod-list">
+          <li>Master Klien</li><li>Master Supplier</li><li>Data Karyawan</li>
+        </ul>
+      </div>
+      <div class="fitur-card">
+        <span class="f-icon">🛒</span><h3>Pembelian</h3>
+        <ul class="mod-list">
+          <li>Form Order Material</li><li>PO Supplier</li>
+        </ul>
+      </div>
+      <div class="fitur-card">
+        <span class="f-icon">🏭</span><h3>Produksi &amp; Jadwal</h3>
+        <ul class="mod-list">
+          <li>Schedule PPIC &amp; Gambar</li>
+        </ul>
+      </div>
+      <div class="fitur-card">
+        <span class="f-icon">💰</span><h3>Keuangan</h3>
+        <ul class="mod-list">
+          <li>Kas Harian</li><li>Akuntansi Global</li><li>Laba/Rugi &amp; Audit Log</li>
+        </ul>
+      </div>
+      <div class="fitur-card">
+        <span class="f-icon">📊</span><h3>Dashboard Utama</h3>
+        <ul class="mod-list">
+          <li>Ringkasan PO aktif &amp; selesai kirim</li><li>Order melewati deadline</li><li>Total nilai PO &amp; laba kotor</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section id="cara-kerja" class="section cara-kerja">
+  <div class="container">
+    <div class="section-head light">
+      <span class="section-tag">🚀 Cara Kerja</span>
+      <h2>Semudah 4 Langkah.<br>Bisa Langsung Pakai Hari Ini.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step-num">1</span><span class="step-icon">📥</span><h3>Pesanan Masuk</h3><p>Pesanan diterima melalui WhatsApp atau kunjungan langsung. Admin mencatatnya ke KejarOrder dalam hitungan menit.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step"><span class="step-num">2</span><span class="step-icon">📋</span><h3>Jadwalkan Mesin</h3><p>Atur mesin dan teknisi yang bertugas. Pantau beban kerja setiap mesin.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step"><span class="step-num">3</span><span class="step-icon">🔄</span><h3>Pantau Proses</h3><p>Perbarui status pengerjaan dari komputer atau ponsel di jaringan workshop. Pemilik memantau seluruhnya dari satu layar.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step"><span class="step-num">4</span><span class="step-icon">✅</span><h3>Selesai & Kirim</h3><p>Lolos QC → invoice dikirim → pembayaran diterima → pesanan selesai. Semua tercatat.</p></div>
+    </div>
+    <div class="cara-note">
+      <img src="assets/mesin-bubut-cnc.jpg" alt="Mesin bubut CNC di workshop machining">
+      <div>
+        <h3>Dari order masuk sampai barang dikirim, semua terpantau.</h3>
+        <p>Tidak perlu buku besar, tidak perlu tanya sana-sini. Buka HP, semua status jelas.</p>
+        <a href="#cta" class="btn btn-primary">Coba Sekarang — Gratis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="section dashboard">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">📱 Dashboard Owner</span>
+      <h2>Pantau Workshop dari Komputer<br>& HP di Jaringan Workshop</h2>
+      <p>Antarmuka sederhana, berbahasa Indonesia, dengan ikon yang jelas. Teknisi dan admin pun mudah mempelajarinya.</p>
+    </div>
+    <div class="dashboard-grid">
+      <div class="dashboard-mockup">
+        <div class="dm-top">
+          <div><small>Selamat pagi,</small><strong>Pak Haji Ahmad 👋</strong></div>
+          <span class="dm-date">Rabu, 17 Des 2026</span>
+        </div>
+        <div class="dm-stats">
+          <div class="dm-stat orange"><span>📥 Order Hari Ini</span><strong>12</strong><small>↑ 3 dari kemarin</small></div>
+          <div class="dm-stat blue"><span>🔄 Sedang Proses</span><strong>8</strong><small>2 mendesak</small></div>
+          <div class="dm-stat green"><span>✅ Selesai Hari Ini</span><strong>15</strong><small>Omzet Rp 8,4 jt</small></div>
+        </div>
+        <div class="dm-list">
+          <div class="dm-order urgent"><span>🔴</span><div><strong>ORD-2845 — Shaft Ø50 x 20pcs</strong><small>Mesin Bubut #1 • Deadline besok 10:00</small></div><span class="dm-status">Proses 75%</span></div>
+          <div class="dm-order"><span>🟡</span><div><strong>ORD-2844 — Bracket Besi x 50pcs</strong><small>Mesin Milling #2 • Deadline Jumat</small></div><span class="dm-status">Proses 40%</span></div>
+          <div class="dm-order"><span>🟢</span><div><strong>ORD-2843 — Pulley Aluminium</strong><small>QC Lolos • Siap kirim</small></div><span class="dm-status done">Selesai</span></div>
+        </div>
+        <div class="dm-alert">⚠️ Stok Besi Ø50 tinggal 3 batang — perlu restock</div>
+      </div>
+      <div class="dashboard-benefit">
+        <h3>Mengapa pemilik menyukai dashboard ini?</h3>
+        <ul>
+          <li>✅ <strong>Sekali lirik langsung paham</strong> — tidak perlu baca laporan panjang</li>
+          <li>✅ <strong>Order mendesak highlighted merah</strong> — langsung tahu prioritas</li>
+          <li>✅ <strong>Bisa diakses banyak perangkat</strong> — PC pemilik, PC PPIC, PC staf, dan HP di Wi-Fi workshop</li>
+          <li>✅ <strong>Multi-pengguna</strong> — admin, teknisi, dan pemilik memiliki akses sesuai perannya</li>
+          <li>✅ <strong>Data tersimpan di komputer workshop Anda</strong> — tidak bergantung pada internet</li>
+        </ul>
+        <div class="owner-quote">
+          <img src="assets/owner-happy.jpg" alt="Pemilik workshop">
+          <div><p>"Dahulu saya harus memantau workshop setiap jam untuk memeriksa status pesanan. Kini cukup membuka ponsel di jaringan workshop, dan semuanya terlihat jelas."</p><strong>— Pak Ahmad, Pemilik Workshop Berkah Jaya, Bekasi</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ERP ASLI -->
+<section class="section erp-shots">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">🖥️ Tampilan Asli Aplikasi</span>
+      <h2>Ini Tampilan KejarOrder<br>yang Akan Anda Pakai</h2>
+      <p>Screenshot langsung dari sistem ERP. Menu jelas, bahasa sederhana, tidak perlu jadi ahli komputer.</p>
+    </div>
+    <div class="erp-gallery">
+      <figure class="erp-main">
+        <img src="assets/erp/dashboard_owner_web.jpg" alt="Dashboard owner KejarOrder: ringkasan PO aktif, order selesai, deadline, dan laba kotor" loading="lazy">
+        <figcaption><strong>Dashboard Owner</strong> — PO aktif, order terlambat, total nilai PO, dan laba kotor dalam satu layar.</figcaption>
+      </figure>
+      <div class="erp-side">
+        <figure><img src="assets/erp/form_penawaran.png" alt="Form penawaran harga" loading="lazy"><figcaption><strong>Penawaran Harga</strong> — buat penawaran dengan cepat.</figcaption></figure>
+        <figure><img src="assets/erp/form_progres.png" alt="Form progres pengerjaan" loading="lazy"><figcaption><strong>Progres Pengerjaan</strong> — update status tiap order.</figcaption></figure>
+        <figure><img src="assets/erp/form_suratjalan.png" alt="Form surat jalan dan invoice" loading="lazy"><figcaption><strong>Surat Jalan & Invoice</strong> — siap kirim ke customer.</figcaption></figure>
+      </div>
+    </div>
+    <figure class="erp-laptop">
+      <img src="assets/erp/form_login_laptop_ai.png" alt="Halaman login ERP KejarOrder tampil di layar laptop" loading="lazy">
+      <figcaption>Halaman masuk ERP. Setiap staf memiliki akun sendiri.</figcaption>
+    </figure>
+    <div class="erp-role">
+      <div><span>👔</span><strong>Pemilik</strong><small>Pantau omzet & laba</small></div>
+      <div><span>📋</span><strong>PPIC</strong><small>Atur jadwal produksi</small></div>
+      <div><span>🧑‍🔧</span><strong>Staf</strong><small>Input progres harian</small></div>
+      <div><span>🔐</span><strong>Login Aman</strong><small>Setiap staf memiliki akun sendiri</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- MANFAAT -->
+<section class="section manfaat">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">💰 Manfaat Nyata</span>
+      <h2>Investasi Kecil, Hasilnya<br>Bisa Langsung Dirasakan</h2>
+    </div>
+    <div class="manfaat-grid">
+      <div class="manfaat-card"><strong>⏱️ Hemat 2-3 jam/hari</strong><p>Tidak perlu rekap manual, tidak perlu menghubungi teknisi satu per satu.</p></div>
+      <div class="manfaat-card"><strong>📈 Order Selesai Lebih Cepat</strong><p>Prioritas jelas, mesin termanfaatkan optimal, dan tenggat waktu terpenuhi.</p></div>
+      <div class="manfaat-card"><strong>😊 Pelanggan Puas &amp; Kembali</strong><p>Update status jelas, barang tepat waktu, harga transparan.</p></div>
+      <div class="manfaat-card"><strong>💸 Tahu Untung Ruginya</strong><p>Setiap order tercatat modal & margin. Tidak ada lagi jual rugi.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="section testimoni">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">⭐ Kata Mereka</span>
+      <h2>Pemilik Workshop yang Sudah<br>Merasakan Perbedaannya</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><p>"Pesanan yang dahulu sering terlewat kini tidak ada lagi. Pelanggan pun terkesan dengan keteraturannya."</p><strong>Budi Santoso</strong><small>Pemilik Sinar Machining, Surabaya</small></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p>"Teknisi saya yang tidak terbiasa dengan gawai pun bisa mengoperasikannya. Cukup menandai status selesai. Pelatihannya hanya 30 menit."</p><strong>Hj. Siti Rahayu</strong><small>Pemilik Putra Jaya Bubut, Tangerang</small></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p>"Di akhir bulan cukup membuka laporan untuk mengetahui omzet dan pesanan terlaris. Dahulu rekap Excel bisa berlangsung hingga larut malam."</p><strong>Andi Wijaya</strong><small>Pemilik Tiga Saudara Teknik, Bandung</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- HARGA -->
+<section id="harga" class="section harga">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">💳 Harga Sekali Bayar</span>
+      <h2>Satu Kali Bayar.<br>Pakai Selamanya.</h2>
+      <p>Tidak ada tagihan bulanan atau tahunan. Investasi sekali untuk sistem yang merapikan administrasi perusahaan Anda, dari order sampai uang masuk.</p>
+    </div>
+    <div class="harga-single">
+      <div class="harga-card popular harga-main">
+        <span class="pop-badge">⭐ PAKET LENGKAP</span>
+        <h3>KejarOrder ERP</h3>
+        <p class="harga-desc">Semua fitur untuk workshop bubut & machining</p>
+        <div class="harga-price"><span class="price">Rp 3.000.000</span><small>sekali bayar • selamanya</small></div>
+        <ul>
+          <li>✅ Order tanpa batas</li>
+          <li>✅ Tracking status pengerjaan</li>
+          <li>✅ Manajemen mesin & stok bahan</li>
+          <li>✅ Invoice, surat jalan & piutang</li>
+          <li>✅ Reminder deadline otomatis</li>
+          <li>✅ Laporan omzet untuk pemilik</li>
+          <li>✅ Multi-pengguna: pemilik, PPIC, staf</li>
+          <li>✅ Data bisa diekspor kapan saja</li>
+        </ul>
+        <a href="#cta" class="btn btn-primary btn-block btn-lg">Beli Sekarang →</a>
+        <p class="harga-try">Mau lihat demo dulu? <a href="https://erp.kejarorder.web.id" target="_blank" rel="noopener">Buka demo di erp.kejarorder.web.id →</a></p>
+      </div>
+      <div class="harga-story">
+        <span class="story-kicker">⚡ Sekali Input, Semua Terintegrasi</span>
+        <h3>Admin Tidak Perlu Lembur di Akhir Bulan.</h3>
+        <p><strong>Dari pesanan hingga pembayaran diterima, tanpa dokumen yang berserakan.</strong> Rekap omzet, piutang, dan laba langsung tersedia. Tidak ada lagi data yang diketik ulang di buku, Excel, dan WhatsApp.</p>
+        <div class="flow">
+          <div><span>📝</span>Input PO</div>
+          <div><span>🛠️</span>Jadwal Produksi</div>
+          <div><span>🚚</span>Surat Jalan</div>
+          <div><span>🧾</span>Invoice</div>
+          <div><span>💰</span>Laba & Piutang</div>
+        </div>
+        <ul class="story-points">
+          <li>⏱️ <strong>Hemat waktu admin:</strong> satu input dipakai untuk semua dokumen.</li>
+          <li>🚫 <strong>Tidak ada pesanan terlewat:</strong> deadline dan status langsung terlihat.</li>
+          <li>📊 <strong>Mengetahui laba rugi per pesanan:</strong> harga jual tidak lagi ditentukan berdasarkan perkiraan.</li>
+          <li>💳 <strong>Rp 3 juta sekali bayar,</strong> pakai selamanya, tanpa tagihan bulanan.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="harga-note">✅ <strong>Tanpa biaya bulanan atau tahunan</strong> • Pembayaran sekali • Data bisa diekspor kapan saja</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section faq">
+  <div class="container narrow">
+    <div class="section-head">
+      <span class="section-tag">❓ Tanya Jawab</span>
+      <h2>Pertanyaan yang Sering Diajukan Pemilik Workshop</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Apakah sistem ini mudah digunakan oleh staf yang kurang familiar dengan teknologi? <span>+</span></button><div class="faq-a"><p>Tentu. KejarOrder dirancang sesederhana mungkin, dengan ikon yang jelas dan bahasa Indonesia. Tersedia pelatihan pada tahap awal, dan teknisi pun dapat mempelajarinya dalam waktu sekitar 30 menit.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Apakah data saya aman? <span>+</span></button><div class="faq-a"><p>Data tersimpan di komputer workshop Anda sendiri, bukan di server pihak lain. Hanya Anda dan tim yang diberi akun yang dapat melihat data workshop.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Bisa dipakai di HP / laptop / PC? <span>+</span></button><div class="faq-a"><p>Software ini berjalan di komputer workshop (Windows). Komputer lain dan HP yang terhubung ke Wi-Fi/LAN yang sama bisa membukanya lewat browser. Tidak perlu install di tiap perangkat.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Bagaimana jika koneksi internet terputus? <span>+</span></button><div class="faq-a"><p>Software tetap berjalan selama komputer workshop dan jaringan Wi-Fi/LAN menyala. Internet hanya dibutuhkan untuk fitur yang memang online.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Apakah ada biaya setup / training? <span>+</span></button><div class="faq-a"><p>Untuk 10 workshop pertama ada promo gratis setup & training. Setelah itu ada biaya setup sekali bayar yang terjangkau — tim kami bantu sampai workshop Anda siap pakai.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Apakah ada biaya bulanan atau tahunan? <span>+</span></button><div class="faq-a"><p>Tidak ada. Anda membayar lisensi KejarOrder sekali, dan bisa dipakai selamanya. Tidak ada tagihan langganan rutin.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="section cta">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Siap Mengelola Pesanan dengan Lebih Tertata?</h2>
+      <p>Sekali bayar, tanpa sewa bulanan atau tahunan. Tim kami bantu setup sampai workshop Anda siap.</p>
+      <!-- Ganti data-daftar-url dengan link tujuan daftar (mis. link.id Anda, atau wa.me/62...) -->
+      <form class="cta-form" id="ctaForm" data-daftar-url="https://wa.me/6281234567890">
+        <input type="text" id="namaWorkshop" placeholder="Nama workshop Anda" required>
+        <input type="tel" id="noWA" placeholder="No. WhatsApp aktif" required>
+        <button type="submit" class="btn btn-primary btn-lg">🚀 Daftar Sekarang</button>
+      </form>
+      <p class="cta-note" id="ctaNote"><a href="https://erp.kejarorder.web.id" target="_blank" rel="noopener">🖥️ Coba ERP di erp.kejarorder.web.id</a> • Atau chat langsung: <a href="https://wa.me/6281234567890?text=Halo%20KejarOrder%2C%20saya%20mau%20coba%20gratis" target="_blank" rel="noopener">💬 WhatsApp Kami</a> • Respon cepat di jam kerja</p>
+      <div class="cta-guarantee">🛡️ Garansi 30 hari uang kembali • 🔒 Data aman & terenkripsi • ❌ Tanpa kartu kredit</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo"><img class="logo-img" src="assets/logo-kejarorder.jpg" alt="Logo KejarOrder"><span class="logo-text">Kejar<span>Order</span></span></div>
+      <p>ERP pencatatan order untuk workshop bubut & machining Indonesia. KejarOrder, ketepatan waktu dalam setiap pesanan.</p>
+      <p class="footer-domain">🌐 <a href="https://kejarorder.web.id">kejarorder.web.id</a></p>
+    </div>
+    <div><h4>Produk</h4><a href="#fitur">Fitur</a><a href="#dashboard">Dashboard</a><a href="#harga">Harga</a><a href="#faq">FAQ</a></div>
+    <div><h4>Bantuan</h4><a href="#cara-kerja">Cara Kerja</a><a href="https://erp.kejarorder.web.id" target="_blank" rel="noopener">Coba ERP</a><a href="#cta">Hubungi Kami</a><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp Support</a></div>
+    <div><h4>Kontak</h4><p>📧 <a href="mailto:erp.kejarorder@gmail.com">erp.kejarorder@gmail.com</a><br>📍 Jakarta, Indonesia<br>🕐 Senin–Sabtu 08.00–17.00 WIB</p></div>
+  </div>
+  <div class="footer-bottom">© 2026 KejarOrder — kejarorder.web.id • Dibuat dengan ❤️ untuk pemilik workshop Indonesia</div>
+</footer>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/6281234567890?text=Halo%20KejarOrder%2C%20saya%20mau%20tanya%20tentang%20ERP%20workshop" target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp">💬</a>
+
+<script src="js/script.js?v=4"></script>
+</body>
+</html>
