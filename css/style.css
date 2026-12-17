@@ -380,3 +380,7 @@ a{text-decoration:none;color:inherit}
   .footer-grid{gap:20px;padding-bottom:24px}
   .topbar{font-size:12px;padding:8px 12px}
 }
+
+/* Logo KejarOrder (gambar) */
+.logo-img{width:48px;height:48px;object-fit:contain;flex-shrink:0;border-radius:10px;background:#fff}
+.footer .logo-img{width:52px;height:52px}
