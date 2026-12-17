@@ -1,0 +1,18 @@
+{
+  // Konfigurasi Cloudflare Workers — situs statis (tanpa Worker script)
+  // Docs: https://developers.cloudflare.com/workers/static-assets/
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kejarorder-website",
+  "compatibility_date": "2026-12-07",
+
+  "assets": {
+    // index.html dan folder gambar/ ada di root repo
+    "directory": "./",
+    // situs satu halaman: file yang tidak ada -> tampilkan index.html
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+
+  // Wajib ada agar build preview (npx wrangler preview) tidak gagal
+  "previews": {}
+}
