@@ -292,3 +292,13 @@ a{text-decoration:none;color:inherit}
 .harga-try{text-align:center;margin-top:12px;color:var(--slate)}
 .harga-try a{color:var(--orange-dark);font-weight:800;text-decoration:underline}
 .cta-note a{text-decoration:underline}
+.harga-single{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;max-width:1040px;margin:0 auto}
+.harga-single .harga-card.harga-main{transform:none;max-width:100%}
+.harga-main ul{display:flex;flex-direction:column;gap:9px;margin-bottom:24px}
+.harga-main .price{font-size:44px}
+.harga-story{background:var(--light);border-radius:20px;padding:34px}
+.harga-story h3{font-size:24px;line-height:1.25;margin-bottom:14px}
+.harga-story p{color:#475569;margin-bottom:12px;font-size:15.5px}
+.story-points{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.story-points li{font-size:15px;color:#334155}
+@media(max-width:860px){.harga-single{grid-template-columns:1fr}}
