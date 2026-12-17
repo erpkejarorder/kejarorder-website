@@ -28,19 +28,6 @@
     });
   });
 
-  // Toggle harga bulanan / tahunan
-  const toggleBtns = document.querySelectorAll('.toggle-btn');
-  toggleBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      toggleBtns.forEach((b) => b.classList.remove('active'));
-      btn.classList.add('active');
-      const period = btn.dataset.period; // 'bulanan' | 'tahunan'
-      document.querySelectorAll('.price[data-bulanan]').forEach((el) => {
-        el.textContent = el.dataset[period];
-      });
-    });
-  });
-
   // Animasi hitung angka di hero
   const counters = document.querySelectorAll('[data-count]');
   const animateCount = (el) => {
@@ -98,7 +85,7 @@
       const text = `Halo KejarOrder, saya mau daftar coba gratis.\nNama bengkel: ${nama}\nNo. WA: ${wa}`;
       window.open(`https://wa.me/6281234567890?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
       const note = document.getElementById('ctaNote');
-      if (note) note.innerHTML = '✅ Terima kasih! Lanjutkan di WhatsApp untuk aktivasi trial 14 hari.';
+      if (note) note.innerHTML = '✅ Terima kasih! Lanjutkan di WhatsApp untuk aktivasi KejarOrder.';
     });
   }
 })();
