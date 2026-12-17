@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KejarOrder — ERP Bengkel Bubut & Machining | kejarorder.web.id</title>
+<meta name="description" content="KejarOrder adalah sistem ERP untuk bengkel bubut & machining. Catat order, pantau pengerjaan, kelola mesin, stok bahan, dan keuangan dalam satu aplikasi. KejarOrder, tepat waktu, tanpa pusing.">
+<meta property="og:title" content="KejarOrder — ERP untuk Bengkel Bubut & Machining">
+<meta property="og:description" content="Order tidak lagi numpuk & lupa deadline. Pantau semua pengerjaan dari HP, kapan saja.">
+<meta property="og:image" content="assets/hero-bengkel.jpg">
+<meta property="og:url" content="https://kejarorder.web.id">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23FF6B00'/><text x='50' y='68' font-size='52' font-weight='900' text-anchor='middle' fill='white' font-family='Arial'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span>🔥 Promo Launching: Gratis setup & training untuk 10 bengkel pertama</span>
+  <a href="#harga">Lihat Paket →</a>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-icon">K</span>
+      <span class="logo-text">Kejar<span>Order</span><small>kejarorder.web.id</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#masalah">Masalah</a>
+      <a href="#fitur">Fitur</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#harga">Harga</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#cta" class="btn btn-outline hide-mobile">Login</a>
+      <a href="#cta" class="btn btn-primary">Coba Gratis →</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="badge">⚙️ ERP Khusus Bengkel Bubut & Machining</div>
+      <h1>Kejar Order,<br><span class="highlight">Tepat Waktu,</span><br>Tanpa Pusing.</h1>
+      <p class="hero-desc">Sistem pencatatan order untuk bengkel bubut Anda. Semua order, status pengerjaan, mesin, stok bahan, sampai keuangan — <strong>tercatat rapi dalam satu aplikasi</strong>, bisa dipantau dari HP.</p>
+      <div class="hero-cta">
+        <a href="#cta" class="btn btn-primary btn-lg">🚀 Mulai Gratis 14 Hari</a>
+        <a href="#dashboard" class="btn btn-ghost btn-lg">▶ Lihat Dashboard</a>
+      </div>
+      <div class="hero-proof">
+        <div class="avatars">
+          <span>👨‍🏭</span><span>👨‍🔧</span><span>👩‍🏭</span><span>🧑‍🏭</span>
+        </div>
+        <p><strong>120+ bengkel</strong> sudah pakai KejarOrder<br><span class="stars">★★★★★ 4.9/5 dari owner bengkel</span></p>
+      </div>
+      <div class="hero-stats">
+        <div><strong data-count="98">0</strong><span>% order tepat waktu</span></div>
+        <div><strong data-count="40">0</strong><span>% lebih cepat selesai</span></div>
+        <div><strong data-count="0">0</strong><span>order lupa / hilang</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="assets/hero-bengkel.jpg" alt="Bengkel bubut machining modern">
+        <div class="float-card card-1">
+          <span class="float-icon">✅</span>
+          <div><strong>Order #ORD-2841</strong><small>Selesai • Tepat Waktu</small></div>
+        </div>
+        <div class="float-card card-2">
+          <span class="float-icon">⏰</span>
+          <div><strong>Deadline H-2</strong><small>3 order mendesak</small></div>
+        </div>
+      </div>
+      <!-- Mini dashboard mockup -->
+      <div class="mini-dashboard">
+        <div class="md-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="md-title">Dashboard Owner — Hari Ini</span>
+        </div>
+        <div class="md-body">
+          <div class="md-row">
+            <div class="md-item"><span>📥 Order Masuk</span><strong>12</strong></div>
+            <div class="md-item"><span>🔄 Sedang Proses</span><strong>8</strong></div>
+            <div class="md-item"><span>✅ Selesai</span><strong>15</strong></div>
+            <div class="md-item"><span>💰 Omzet</span><strong>Rp 8,4jt</strong></div>
+          </div>
+          <div class="md-progress">
+            <div class="md-progress-head"><span>Mesin Bubut #1 — Shaft Ø50</span><span>75%</span></div>
+            <div class="bar"><div class="fill" style="width:75%"></div></div>
+          </div>
+          <div class="md-progress">
+            <div class="md-progress-head"><span>Mesin Milling #2 — Bracket</span><span>40%</span></div>
+            <div class="bar"><div class="fill orange" style="width:40%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUSTED -->
+<section class="trusted">
+  <div class="container">
+    <p>Dipercaya bengkel machining di seluruh Indonesia</p>
+    <div class="trusted-logos">
+      <span>🏭 Bengkel Berkah Jaya</span><span>⚙️ Sinar Machining</span><span>🔩 Putra Jaya Bubut</span><span>🛠️ Tiga Saudara Teknik</span><span>⚡ Maju Bersama CNC</span>
+    </div>
+  </div>
+</section>
+
+<!-- MASALAH -->
+<section id="masalah" class="section masalah">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">😩 Kenal Masalah Ini?</span>
+      <h2>Order Numpuk, Deadline Kejar-kejaran,<br>Owner Paling Pusing</h2>
+      <p>Kalau masih catat di buku / WhatsApp / Excel, ini yang sering terjadi:</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-card"><span class="p-icon">📝</span><h3>Catatan Berantakan</h3><p>Order masuk dari WA, telepon, datang langsung — semua tercampur. Ada yang lupa dicatat.</p></div>
+      <div class="problem-card"><span class="p-icon">⏰</span><h3>Lupa Deadline</h3><p>Customer tanya "sudah jadi belum?" baru sadar order belum dikerjakan. Pelanggan kecewa.</p></div>
+      <div class="problem-card"><span class="p-icon">🔍</span><h3>Tidak Tahu Status</h3><p>Mesin mana yang nganggur, mesin mana yang overload? Owner harus jalan keliling bengkel terus.</p></div>
+      <div class="problem-card"><span class="p-icon">💸</span><h3>Rugi Diam-diam</h3><p>Tidak tahu modal & keuntungan per order. Harga jual asal tebak, margin tipis tidak terasa.</p></div>
+      <div class="problem-card"><span class="p-icon">📦</span><h3>Stok Bahan Habis</h3><p>Besi / baja habis di tengah jalan, pengerjaan berhenti. Order telat, customer kabur.</p></div>
+      <div class="problem-card"><span class="p-icon">📱</span><h3>WA Banjir</h3><p>Customer, tukang, supplier semua chat di WA yang sama. Chat penting tenggelam.</p></div>
+    </div>
+    <div class="masalah-cta">
+      <p><strong>Solusinya bukan tambah orang. Solusinya sistem yang rapi.</strong></p>
+      <a href="#fitur" class="btn btn-primary">Lihat Solusinya ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- FITUR -->
+<section id="fitur" class="section fitur">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">✨ Fitur Utama</span>
+      <h2>Satu Aplikasi untuk Semua<br>Kebutuhan Bengkel Anda</h2>
+      <p>Dirancang khusus untuk bengkel bubut & machining — bukan ERP pabrik besar yang rumit.</p>
+    </div>
+    <div class="fitur-grid">
+      <div class="fitur-card featured">
+        <span class="f-icon">📥</span><h3>Catat Order Masuk</h3><p>Input order dari pelanggan: nama, barang, spesifikasi, jumlah, harga, deadline. Otomatis dapat nomor order & struk.</p><span class="f-badge">Paling Sering Dipakai</span>
+      </div>
+      <div class="fitur-card"><span class="f-icon">🔄</span><h3>Tracking Status Pengerjaan</h3><p>Pantau status real-time: Antrian → Proses → Finishing → QC → Selesai → Terkirim. Customer bisa dikasih link tracking.</p></div>
+      <div class="fitur-card"><span class="f-icon">⚙️</span><h3>Manajemen Mesin</h3><p>Catat mesin bubut, milling, grinding, CNC. Lihat mesin mana yang sibuk / nganggur, jadwal perawatan.</p></div>
+      <div class="fitur-card"><span class="f-icon">📦</span><h3>Stok Bahan Baku</h3><p>Pantau stok besi, baja, aluminium, dll. Dapat peringatan otomatis kalau stok menipis.</p></div>
+      <div class="fitur-card"><span class="f-icon">🧮</span><h3>Kalkulasi Harga Otomatis</h3><p>Hitung modal bahan + jasa + listrik per order. Tahu keuntungan sebelum kasih harga ke customer.</p></div>
+      <div class="fitur-card"><span class="f-icon">🧾</span><h3>Invoice & Pembayaran</h3><p>Buat invoice, catat DP / pelunasan, kirim via WA. Laporan piutang jelas siapa yang belum bayar.</p></div>
+      <div class="fitur-card"><span class="f-icon">⏰</span><h3>Reminder Deadline</h3><p>Pengingat otomatis H-3, H-1, dan hari-H untuk order mendesak. Tidak ada lagi order terlewat.</p></div>
+      <div class="fitur-card"><span class="f-icon">📊</span><h3>Laporan untuk Owner</h3><p>Omzet harian/bulanan, order terbanyak, performa mesin & tukang. Keputusan bisnis pakai data, bukan feeling.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section id="cara-kerja" class="section cara-kerja">
+  <div class="container">
+    <div class="section-head light">
+      <span class="section-tag">🚀 Cara Kerja</span>
+      <h2>Semudah 4 Langkah.<br>Bisa Langsung Pakai Hari Ini.</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step-num">1</span><span class="step-icon">📥</span><h3>Order Masuk</h3><p>Customer order via WA / datang. Admin input ke KejarOrder dalam 1 menit.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step"><span class="step-num">2</span><span class="step-icon">📋</span><h3>Jadwalkan Mesin</h3><p>Atur mesin & tukang yang mengerjakan. Lihat beban kerja tiap mesin.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step"><span class="step-num">3</span><span class="step-icon">🔄</span><h3>Pantau Proses</h3><p>Update status pengerjaan dari HP. Owner pantau dari rumah / mana saja.</p></div>
+      <div class="step-arrow">→</div>
+      <div class="step"><span class="step-num">4</span><span class="step-icon">✅</span><h3>Selesai & Kirim</h3><p>QC lolos → invoice terkirim → customer bayar → order selesai. Semua tercatat.</p></div>
+    </div>
+    <div class="cara-note">
+      <img src="assets/mesin-bubut-cnc.jpg" alt="Mesin bubut CNC di bengkel machining">
+      <div>
+        <h3>Dari order masuk sampai barang dikirim, semua terpantau.</h3>
+        <p>Tidak perlu buku besar, tidak perlu tanya sana-sini. Buka HP, semua status jelas.</p>
+        <a href="#cta" class="btn btn-primary">Coba Sekarang — Gratis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="section dashboard">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">📱 Dashboard Owner</span>
+      <h2>Pantau Bengkel dari HP,<br>Dari Rumah Pun Bisa</h2>
+      <p>Interface sederhana, bahasa Indonesia, ikon besar. Tukang & admin juga gampang belajarnya.</p>
+    </div>
+    <div class="dashboard-grid">
+      <div class="dashboard-mockup">
+        <div class="dm-top">
+          <div><small>Selamat pagi,</small><strong>Pak Haji Ahmad 👋</strong></div>
+          <span class="dm-date">Rabu, 17 Des 2026</span>
+        </div>
+        <div class="dm-stats">
+          <div class="dm-stat orange"><span>📥 Order Hari Ini</span><strong>12</strong><small>↑ 3 dari kemarin</small></div>
+          <div class="dm-stat blue"><span>🔄 Sedang Proses</span><strong>8</strong><small>2 mendesak</small></div>
+          <div class="dm-stat green"><span>✅ Selesai Hari Ini</span><strong>15</strong><small>Omzet Rp 8,4 jt</small></div>
+        </div>
+        <div class="dm-list">
+          <div class="dm-order urgent"><span>🔴</span><div><strong>ORD-2845 — Shaft Ø50 x 20pcs</strong><small>Mesin Bubut #1 • Deadline besok 10:00</small></div><span class="dm-status">Proses 75%</span></div>
+          <div class="dm-order"><span>🟡</span><div><strong>ORD-2844 — Bracket Besi x 50pcs</strong><small>Mesin Milling #2 • Deadline Jumat</small></div><span class="dm-status">Proses 40%</span></div>
+          <div class="dm-order"><span>🟢</span><div><strong>ORD-2843 — Pulley Aluminium</strong><small>QC Lolos • Siap kirim</small></div><span class="dm-status done">Selesai</span></div>
+        </div>
+        <div class="dm-alert">⚠️ Stok Besi Ø50 tinggal 3 batang — perlu restock</div>
+      </div>
+      <div class="dashboard-benefit">
+        <h3>Kenapa owner suka dashboard ini?</h3>
+        <ul>
+          <li>✅ <strong>Sekali lirik langsung paham</strong> — tidak perlu baca laporan panjang</li>
+          <li>✅ <strong>Order mendesak highlighted merah</strong> — langsung tahu prioritas</li>
+          <li>✅ <strong>Bisa diakses semua perangkat</strong> — HP, tablet, laptop, PC bengkel</li>
+          <li>✅ <strong>Multi-user</strong> — admin, tukang, owner masing-masing punya akses sesuai peran</li>
+          <li>✅ <strong>Data aman di cloud</strong> — laptop rusak pun data tidak hilang</li>
+        </ul>
+        <div class="owner-quote">
+          <img src="assets/owner-happy.jpg" alt="Owner bengkel">
+          <div><p>"Dulu saya harus keliling bengkel tiap jam buat cek status. Sekarang cukup buka HP dari rumah, semua kelihatan."</p><strong>— Pak Ahmad, Owner Bengkel Berkah Jaya, Bekasi</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ERP ASLI -->
+<section class="section erp-shots">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">🖥️ Tampilan Asli Aplikasi</span>
+      <h2>Ini Tampilan KejarOrder<br>yang Akan Anda Pakai</h2>
+      <p>Screenshot langsung dari sistem ERP. Menu jelas, bahasa sederhana, tidak perlu jadi ahli komputer.</p>
+    </div>
+    <div class="erp-gallery">
+      <figure class="erp-main">
+        <img src="assets/erp/dashboard_owner_web.jpg" alt="Dashboard owner KejarOrder: ringkasan PO aktif, order selesai, deadline, dan laba kotor" loading="lazy">
+        <figcaption><strong>Dashboard Owner</strong> — PO aktif, order terlambat, total nilai PO, dan laba kotor dalam satu layar.</figcaption>
+      </figure>
+      <div class="erp-side">
+        <figure><img src="assets/erp/form_penawaran.png" alt="Form penawaran harga" loading="lazy"><figcaption><strong>Penawaran Harga</strong> — buat penawaran dengan cepat.</figcaption></figure>
+        <figure><img src="assets/erp/form_progres.png" alt="Form progres pengerjaan" loading="lazy"><figcaption><strong>Progres Pengerjaan</strong> — update status tiap order.</figcaption></figure>
+        <figure><img src="assets/erp/form_suratjalan.png" alt="Form surat jalan dan invoice" loading="lazy"><figcaption><strong>Surat Jalan & Invoice</strong> — siap kirim ke customer.</figcaption></figure>
+      </div>
+    </div>
+    <div class="erp-role">
+      <div><span>👔</span><strong>Owner</strong><small>Pantau omzet & laba</small></div>
+      <div><span>📋</span><strong>PPIC</strong><small>Atur jadwal produksi</small></div>
+      <div><span>🧑‍🔧</span><strong>Staf</strong><small>Input progres harian</small></div>
+      <div><span>🔐</span><strong>Login Aman</strong><small>Tiap orang punya akun sendiri</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- MANFAAT -->
+<section class="section manfaat">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">💰 Manfaat Nyata</span>
+      <h2>Investasi Kecil, Hasilnya<br>Bisa Langsung Dirasakan</h2>
+    </div>
+    <div class="manfaat-grid">
+      <div class="manfaat-card"><strong>⏱️ Hemat 2-3 jam/hari</strong><p>Tidak perlu rekap manual, tidak perlu telepon tukang satu-satu.</p></div>
+      <div class="manfaat-card"><strong>📈 Order Selesai Lebih Cepat</strong><p>Prioritas jelas, mesin tidak nganggur, deadline tercapai.</p></div>
+      <div class="manfaat-card"><strong>😊 Customer Puas & Balik Lagi</strong><p>Update status jelas, barang tepat waktu, harga transparan.</p></div>
+      <div class="manfaat-card"><strong>💸 Tahu Untung Ruginya</strong><p>Setiap order tercatat modal & margin. Tidak ada lagi jual rugi.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section class="section testimoni">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">⭐ Kata Mereka</span>
+      <h2>Owner Bengkel yang Sudah<br>Merasakan Bedanya</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card"><div class="stars">★★★★★</div><p>"Order yang dulu sering lupa sekarang tidak ada lagi. Customer sampai kaget kok sekarang rapi banget."</p><strong>Budi Santoso</strong><small>Owner Sinar Machining, Surabaya</small></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p>"Tukang saya yang gaptek HP saja bisa pakai. Tinggal tap status selesai. Training cuma 30 menit."</p><strong>Hj. Siti Rahayu</strong><small>Owner Putra Jaya Bubut, Tangerang</small></div>
+      <div class="testi-card"><div class="stars">★★★★★</div><p>"Akhir bulan tinggal buka laporan, langsung tahu omzet & order terlaris. Dulu rekap Excel sampai tengah malam."</p><strong>Andi Wijaya</strong><small>Owner Tiga Saudara Teknik, Bandung</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- HARGA -->
+<section id="harga" class="section harga">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-tag">💳 Paket Harga</span>
+      <h2>Harga Jujur, Tanpa Biaya Tersembunyi</h2>
+      <p>Pilih sesuai ukuran bengkel Anda. Semua paket bisa upgrade/downgrade kapan saja.</p>
+    </div>
+    <div class="harga-toggle">
+      <button class="toggle-btn active" data-period="bulanan">Bulanan</button>
+      <button class="toggle-btn" data-period="tahunan">Tahunan <span class="save">Hemat 20%</span></button>
+    </div>
+    <div class="harga-grid">
+      <div class="harga-card">
+        <h3>Starter</h3><p class="harga-desc">Untuk bengkel kecil 1-3 mesin</p>
+        <div class="harga-price"><span class="price" data-bulanan="Rp 149rb" data-tahunan="Rp 119rb">Rp 149rb</span><small>/bulan</small></div>
+        <ul><li>✅ 50 order / bulan</li><li>✅ 3 mesin</li><li>✅ Tracking status</li><li>✅ Invoice & struk</li><li>✅ 2 user</li></ul>
+        <a href="#cta" class="btn btn-outline btn-block">Pilih Starter</a>
+      </div>
+      <div class="harga-card popular">
+        <span class="pop-badge">⭐ PALING LARIS</span>
+        <h3>Pro</h3><p class="harga-desc">Untuk bengkel menengah 4-10 mesin</p>
+        <div class="harga-price"><span class="price" data-bulanan="Rp 299rb" data-tahunan="Rp 239rb">Rp 299rb</span><small>/bulan</small></div>
+        <ul><li>✅ Order tanpa batas</li><li>✅ 10 mesin + stok bahan</li><li>✅ Kalkulasi harga & margin</li><li>✅ Reminder deadline</li><li>✅ Laporan owner</li><li>✅ 5 user + support WA</li></ul>
+        <a href="#cta" class="btn btn-primary btn-block">Pilih Pro →</a>
+      </div>
+      <div class="harga-card">
+        <h3>Enterprise</h3><p class="harga-desc">Untuk bengkel besar / multi-cabang</p>
+        <div class="harga-price"><span class="price" data-bulanan="Rp 599rb" data-tahunan="Rp 479rb">Rp 599rb</span><small>/bulan</small></div>
+        <ul><li>✅ Semua fitur Pro</li><li>✅ Mesin & user tanpa batas</li><li>✅ Multi-cabang</li><li>✅ API & integrasi</li><li>✅ Dedicated support</li></ul>
+        <a href="#cta" class="btn btn-outline btn-block">Hubungi Kami</a>
+      </div>
+    </div>
+    <p class="harga-note">🎁 Semua paket: <strong>Gratis 14 hari trial</strong> • Tanpa kartu kredit • Batal kapan saja • Data bisa diekspor</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section faq">
+  <div class="container narrow">
+    <div class="section-head">
+      <span class="section-tag">❓ Tanya Jawab</span>
+      <h2>Sering Ditanyakan Owner Bengkel</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Saya gaptek teknologi, bisa pakai? <span>+</span></button><div class="faq-a"><p>Bisa banget. KejarOrder dirancang sesederhana mungkin — ikon besar, bahasa Indonesia, dan ada training gratis saat awal. Tukang yang biasa pun bisa belajar dalam 30 menit.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Apakah data saya aman? <span>+</span></button><div class="faq-a"><p>Data tersimpan aman di cloud dengan backup otomatis. Hanya Anda dan tim yang diberi akses yang bisa melihat data bengkel Anda.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Bisa dipakai di HP / laptop / PC? <span>+</span></button><div class="faq-a"><p>Bisa di semua perangkat yang terhubung internet — HP Android/iPhone, laptop, tablet, sampai PC di bengkel. Tidak perlu install, cukup buka browser.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Bagaimana kalau internet mati? <span>+</span></button><div class="faq-a"><p>Mode offline tersedia untuk pencatatan dasar. Data akan tersinkron otomatis begitu internet kembali.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Apakah ada biaya setup / training? <span>+</span></button><div class="faq-a"><p>Untuk 10 bengkel pertama ada promo gratis setup & training. Setelah itu ada biaya setup sekali bayar yang terjangkau — tim kami bantu sampai bengkel Anda siap pakai.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Bisa batal kapan saja? <span>+</span></button><div class="faq-a"><p>Bisa. Tidak ada kontrak jangka panjang. Data Anda bisa diekspor kapan saja dalam format Excel/CSV.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="section cta">
+  <div class="container">
+    <div class="cta-box">
+      <h2>Siap Kejar Order Tanpa Pusing?</h2>
+      <p>Coba gratis 14 hari. Tanpa kartu kredit. Tim kami bantu setup sampai bengkel Anda siap.</p>
+      <form class="cta-form" id="ctaForm">
+        <input type="text" id="namaBengkel" placeholder="Nama bengkel Anda" required>
+        <input type="tel" id="noWA" placeholder="No. WhatsApp aktif" required>
+        <button type="submit" class="btn btn-primary btn-lg">🚀 Daftar Gratis Sekarang</button>
+      </form>
+      <p class="cta-note" id="ctaNote">Atau chat langsung: <a href="https://wa.me/6281234567890?text=Halo%20KejarOrder%2C%20saya%20mau%20coba%20gratis" target="_blank" rel="noopener">💬 WhatsApp Kami</a> • Respon cepat di jam kerja</p>
+      <div class="cta-guarantee">🛡️ Garansi 30 hari uang kembali • 🔒 Data aman & terenkripsi • ❌ Tanpa kartu kredit</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="logo"><span class="logo-icon">K</span><span class="logo-text">Kejar<span>Order</span></span></div>
+      <p>ERP pencatatan order untuk bengkel bubut & machining Indonesia. KejarOrder, tepat waktu, tanpa pusing.</p>
+      <p class="footer-domain">🌐 <a href="https://kejarorder.web.id">kejarorder.web.id</a></p>
+    </div>
+    <div><h4>Produk</h4><a href="#fitur">Fitur</a><a href="#dashboard">Dashboard</a><a href="#harga">Harga</a><a href="#faq">FAQ</a></div>
+    <div><h4>Bantuan</h4><a href="#cara-kerja">Cara Kerja</a><a href="#cta">Daftar Gratis</a><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp Support</a></div>
+    <div><h4>Kontak</h4><p>📧 halo@kejarorder.web.id<br>📍 Jakarta, Indonesia<br>🕐 Senin–Sabtu 08.00–17.00 WIB</p></div>
+  </div>
+  <div class="footer-bottom">© 2026 KejarOrder — kejarorder.web.id • Dibuat dengan ❤️ untuk owner bengkel Indonesia</div>
+</footer>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/6281234567890?text=Halo%20KejarOrder%2C%20saya%20mau%20tanya%20tentang%20ERP%20bengkel" target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp">💬</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
