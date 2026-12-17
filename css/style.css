@@ -440,3 +440,6 @@ body{
 /* Navbar tanpa promo bar */
 .navbar{top:0}
 .logo-text{display:inline-block}
+
+/* Label SOLUSI: lebih kecil, italic */
+.solusi-tag{font-size:10px !important;font-style:italic !important;font-weight:700;padding:3px 8px;letter-spacing:.3px;border-radius:6px;margin-left:2px;font-synthesis:style}
