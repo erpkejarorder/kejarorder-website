@@ -443,3 +443,10 @@ body{
 
 /* Label SOLUSI: lebih kecil, italic */
 .solusi-tag{font-size:10px !important;font-style:italic !important;font-weight:700;padding:3px 8px;letter-spacing:.3px;border-radius:6px;margin-left:2px;font-synthesis:style}
+
+/* Daftar modul ERP di bagian fitur */
+.mod-list{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.mod-list li{font-size:14.5px;color:var(--slate);padding-left:16px;position:relative}
+.mod-list li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.fitur-card.featured .mod-list li{color:#CBD5E1}
+.fitur-card h3{margin-bottom:10px}
