@@ -80,9 +80,9 @@
   if (form) {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const nama = document.getElementById('namaBengkel').value.trim();
+      const nama = document.getElementById('namaWorkshop').value.trim();
       const wa = document.getElementById('noWA').value.trim();
-      const text = `Halo KejarOrder, saya mau daftar coba gratis.\nNama bengkel: ${nama}\nNo. WA: ${wa}`;
+      const text = `Halo KejarOrder, saya mau daftar coba gratis.\nNama workshop: ${nama}\nNo. WA: ${wa}`;
       window.open(`https://wa.me/6281234567890?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
       const note = document.getElementById('ctaNote');
       if (note) note.innerHTML = '✅ Terima kasih! Lanjutkan di WhatsApp untuk aktivasi KejarOrder.';

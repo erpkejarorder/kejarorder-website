@@ -1,6 +1,6 @@
 # kejarorder-website
 
-Website promosi **KejarOrder** (ERP untuk bengkel bubut & machining).
+Website promosi **KejarOrder** (ERP untuk workshop bubut & machining).
 Situs statis: `index.html`, `css/style.css`, `js/script.js`, dan folder `assets/`.
 Tidak perlu build, tidak perlu npm.
 
