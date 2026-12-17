@@ -434,3 +434,13 @@ body{
 .dm-stat.green{background:#E9FBF3;color:#0B6B43}
 .harga-card.popular .pop-badge,.f-badge{background:var(--orange)}
 .wa-float{background:#25D366}
+
+/* Label SOLUSI di samping logo */
+.solusi-tag{background:var(--orange);color:#fff;font-weight:900;font-size:12px;letter-spacing:1px;padding:5px 10px;border-radius:8px;margin-left:4px;white-space:nowrap}
+/* Tombol Coba Gratis melayang di bawah tengah */
+.cta-float{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);z-index:180;box-shadow:0 10px 28px rgba(248,136,8,.45);padding:13px 26px;white-space:nowrap}
+.cta-float:hover{transform:translateX(-50%) translateY(-2px)}
+@media(max-width:560px){.cta-float{bottom:16px;padding:12px 20px;font-size:14px}}
+/* Navbar tanpa promo bar */
+.navbar{top:0}
+.logo-text{display:inline-block}
