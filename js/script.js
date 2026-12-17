@@ -75,17 +75,23 @@
     revealTargets.forEach((el) => el.classList.add('visible'));
   }
 
-  // Form pendaftaran -> kirim ke WhatsApp (tanpa backend)
+  // Form pendaftaran: tujuan diatur lewat atribut data-daftar-url di HTML
   const form = document.getElementById('ctaForm');
   if (form) {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const nama = document.getElementById('namaWorkshop').value.trim();
       const wa = document.getElementById('noWA').value.trim();
-      const text = `Halo KejarOrder, saya mau daftar coba gratis.\nNama workshop: ${nama}\nNo. WA: ${wa}`;
-      window.open(`https://wa.me/6281234567890?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      const target = form.dataset.daftarUrl || '';
+      const text = `Halo KejarOrder, saya mau daftar.\nNama workshop: ${nama}\nNo. WA: ${wa}`;
+      if (target.includes('wa.me')) {
+        const sep = target.includes('?') ? '&' : '?';
+        window.open(`${target}${sep}text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      } else if (target) {
+        window.open(target, '_blank', 'noopener');
+      }
       const note = document.getElementById('ctaNote');
-      if (note) note.innerHTML = '✅ Terima kasih! Lanjutkan di WhatsApp untuk aktivasi KejarOrder.';
+      if (note) note.innerHTML = '✅ Terima kasih! Data Anda sudah kami terima. Tim kami akan menghubungi Anda.';
     });
   }
 })();
