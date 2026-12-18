@@ -215,11 +215,13 @@ button { font-family: inherit; cursor: pointer; }
 
 .brand { display: inline-flex; align-items: center; gap: 11px; }
 .brand-logo {
-  width: 36px;
+  width: 40px;
   height: 36px;
   border-radius: 10px;
-  object-fit: cover;
-  box-shadow: 0 6px 18px -6px rgba(255, 138, 31, 0.55);
+  object-fit: contain;
+  background: #fff;
+  padding: 3px;
+  box-shadow: 0 6px 18px -8px rgba(120, 160, 255, 0.55);
 }
 .brand-name { font-weight: 800; font-size: 1.18rem; letter-spacing: -0.02em; }
 .brand-name span { color: var(--accent); }
@@ -248,7 +250,6 @@ button { font-family: inherit; cursor: pointer; }
   transition: color 0.2s, background 0.2s;
 }
 .nav-links > a:not(.btn):hover { color: var(--text); background: rgba(255, 255, 255, 0.06); }
-.nav-cta { margin-left: 10px; padding: 10px 20px; }
 
 .nav-toggle {
   display: none;
@@ -1143,6 +1144,8 @@ h3.mini svg { color: var(--accent); }
   margin-top: 32px;
 }
 .cta-sub { margin-top: 14px; font-size: 0.85rem; color: var(--muted-2); }
+.cta-sub a { color: var(--accent); font-weight: 700; }
+.cta-sub a:hover { text-decoration: underline; }
 
 .cta-trust {
   display: flex;
@@ -1301,7 +1304,6 @@ h3.mini svg { color: var(--accent); }
   }
   .nav-links.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
   .nav-links > a:not(.btn) { padding: 13px 14px; font-size: 1rem; }
-  .nav-cta { margin: 10px 0 0; }
   .nav-toggle { display: inline-flex; }
   .brand-tagline { display: none; }
 
