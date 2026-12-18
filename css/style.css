@@ -459,3 +459,76 @@ body{
     linear-gradient(90deg, rgba(10,42,110,.16) 1px, transparent 1px);
   background-size:40px 40px;
 }
+
+/* ===== TEMA GELAP ===== */
+body{
+  background-color:#07143A;
+  color:#E2E8F0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size:40px 40px;
+  background-attachment:fixed;
+}
+h1,h2,h3,h4{color:#fff}
+.section-head p{color:#B6C2D9}
+.section-tag{background:rgba(8,184,248,.14);color:#7DD3FC}
+
+/* Navbar & topbar */
+.navbar{background:rgba(7,20,58,.94);border-bottom-color:rgba(255,255,255,.08)}
+.navbar.scrolled{box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.logo-text{color:#fff}
+.logo-text small{color:#94A3B8}
+.nav-links a{color:#E2E8F0}
+.nav-links a:hover{color:#FFC978}
+.hamburger{color:#fff}
+.navbar .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.navbar .btn-outline:hover{border-color:#FFC978;color:#FFC978}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#0B2259 0%,#07143A 60%,#0A1A45 100%)}
+.hero h1{color:#fff}
+.hero-desc{color:#B6C2D9}
+.hero-desc strong{color:#fff}
+.hero-proof p{color:#CBD5E1}
+.hero-stats{border-top-color:rgba(255,255,255,.12)}
+.hero-stats span{color:#94A3B8}
+.badge{background:rgba(255,255,255,.06);border-color:rgba(248,136,8,.6);color:#FFC978}
+.btn-ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.25);color:#fff}
+.btn-ghost:hover{border-color:#FFC978;color:#FFC978}
+.float-card{color:#0A2A6E}
+.mini-dashboard{color:#0A2A6E}
+.trusted{border-bottom-color:rgba(255,255,255,.08)}
+.trusted p,.trusted-logos{color:#94A3B8}
+
+/* Bagian yang sebelumnya terang */
+.masalah,.erp-shots,.dashboard,.testimoni,.faq,.harga{background:rgba(7,20,58,.55)}
+.masalah-cta{background:#0B2259;border:1px solid rgba(255,255,255,.08)}
+.harga-note,.harga-try{color:#94A3B8}
+.harga-try a{color:#FFC978}
+
+/* Kartu putih: teks tetap navy */
+.problem-card,.fitur-card,.testi-card,.harga-card,.faq-item,.dashboard-mockup,.manfaat-card,
+.erp-gallery figure,.erp-laptop,.erp-role div,.owner-quote{color:#0A2A6E}
+.fitur-card.featured{color:#fff}
+.fitur-card.featured h3{color:#fff}
+.fitur-card.featured p,.fitur-card.featured .mod-list li{color:#CBD5E1}
+.dashboard-benefit h3{color:#fff}
+.dashboard-benefit li{color:#D6E0F0}
+.harga-story{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#E2E8F0}
+.harga-story h3{color:#fff}
+.harga-story p{color:#B6C2D9}
+.story-points li{color:#D6E0F0}
+.story-kicker{background:var(--orange);color:#fff}
+.flow div{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:#fff}
+.cara-note{background:rgba(255,255,255,.06)}
+.faq-q{color:#0A2A6E}
+
+/* Footer */
+.footer{background:#040D28}
+
+/* Menu HP */
+@media(max-width:860px){
+  .nav-links{background:#0B2259;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .nav-links a{color:#fff}
+}
