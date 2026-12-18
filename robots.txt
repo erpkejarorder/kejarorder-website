@@ -1,0 +1,7 @@
+# robots.txt — KejarOrder
+User-agent: *
+Allow: /
+Disallow: /assets/
+
+# Sitemap
+Sitemap: https://kejarorder.web.id/sitemap.xml

@@ -238,7 +238,7 @@ button { font-family: inherit; cursor: pointer; }
   border-left: 1px solid var(--border-strong);
   transform: translateY(1px);
 }
-.brand-tagline::first-letter { text-transform: uppercase; }
+
 
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links > a:not(.btn) {
@@ -1914,3 +1914,26 @@ h3.mini svg { color: var(--accent); }
   .image-dialog-media { padding: 12px; max-height: 56vh; }
   .image-dialog.zoomed .image-dialog-media img { width: 220%; }
 }
+
+/* ===== Keyword band (SEO-visible chips) ===== */
+.keyword-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 26px 20px;
+  max-width: 1120px;
+  margin: 0 auto;
+  font-size: 0.9rem;
+}
+.keyword-band > span { color: var(--muted-2); font-weight: 600; margin-right: 4px; }
+.keyword-band a {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  transition: color .2s, border-color .2s, background .2s;
+}
+.keyword-band a:hover { color: var(--text); border-color: rgba(255, 138, 31, 0.5); background: rgba(255, 138, 31, 0.08); }
