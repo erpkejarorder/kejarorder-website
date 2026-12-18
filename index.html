@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070a10">
+  <meta name="description" content="KejarOrder — Software ERP untuk workshop bubut & machining. Sekali input PO, jadwal produksi, surat jalan, invoice, laba & piutang terintegrasi. Sekali bayar, pakai selamanya.">
+  <title>KejarOrder — Software ERP Workshop Bubut &amp; Machining</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== SVG Icon Symbols ===== -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-inbox" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h5l1.5 2.5h5L16 13h5"/><path d="M4.5 6.5h15L21 13v5.5H3V13z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H18v3"/><rect x="3" y="7.5" width="18" height="12" rx="2.5"/><circle cx="16.5" cy="13.5" r="1.2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.3A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/><path d="M2.5 4h2.6l2.3 11.2a1.8 1.8 0 0 0 1.8 1.4h8.4a1.8 1.8 0 0 0 1.8-1.5L20.5 8H6"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l5 3V10l5 3V7l6 3.5V21z"/><path d="M3 21h18"/><path d="M7 21v-3.5h3V21M14 21v-3.5h3V21"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V11M10 20V4M16 20v-6M2 20h20"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9.5"/></symbol>
+    <symbol id="i-checkbold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5 10-11"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.2-7.5 9.5-4.4-1.3-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5L4.5 13.5H11L10 21.5l8.5-11H12l1-8z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.8 3.5 2.8 3.5 5.7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5A8 8 0 0 0 6.4 6.4L4 8.5"/><path d="M4 4v4.5h4.5"/><path d="M4 12.5a8 8 0 0 0 13.6 5.1L20 15.5"/><path d="M20 20v-4.5h-4.5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v10h-11zM13.5 10h4l3 3.5v3h-7z"/><circle cx="6.5" cy="18" r="1.7"/><circle cx="17" cy="18" r="1.7"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h8l4.5 4.5V20.5H6z"/><path d="M14 3.5V8h4.5"/><path d="M9 13h6M9 16.5h6"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M9 20.5h6M12 16.5v4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.4l-5.8 3.1 1.1-6.5L2.6 9.4l6.5-.9z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18.5 16.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.2A2.6 2.6 0 0 1 14.5 10c0 1.8-2.5 2-2.5 3.7"/><circle cx="12" cy="17" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11.5V4.5H10.5L20.5 14.5 13.5 21.5z"/><circle cx="7.5" cy="8.5" r="1.4"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M8 20H4v-4"/></symbol>
+  </svg>
+
+  <!-- ===== Fixed Grid Background ===== -->
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="Logo KejarOrder" class="brand-logo" width="36" height="36" onerror="this.style.display='none'">
+        <span class="brand-name">Kejar<span>Order</span></span>
+        <span class="brand-tagline">solusi administrasi workshop</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#masalah">Masalah</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#cara-kerja">Cara Kerja</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#tampilan">Tampilan</a>
+        <a href="#harga">Harga</a>
+        <a href="#faq">FAQ</a>
+        <a href="#cta" class="btn btn-primary nav-cta">Coba Gratis</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+        <svg class="ic-menu" width="22" height="22"><use href="#i-menu"/></svg>
+        <svg class="ic-close" width="22" height="22"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge reveal"><svg width="14" height="14"><use href="#i-zap"/></svg> Software ERP untuk Workshop Bubut &amp; Machining</span>
+          <h1 class="reveal" style="--d:.06s">Tinggalkan Rekap Manual dan Excel.<br><span class="grad-text">Pesanan Selesai Tepat Waktu.</span></h1>
+          <p class="lead reveal" style="--d:.12s"><strong>Sekali input PO, semua terintegrasi</strong> — jadwal produksi, surat jalan, invoice, sampai laba &amp; piutang. Pelanggan menanyakan status pesanan? Jawabannya sudah tersedia di layar.</p>
+
+          <div class="hero-actions reveal" style="--d:.18s">
+            <a href="#harga" class="btn btn-primary btn-lg"><svg width="18" height="18"><use href="#i-tag"/></svg> Lihat Harga Sekali Bayar</a>
+            <a href="https://erp.kejarorder.web.id/" target="_blank" rel="noopener" class="btn btn-ghost btn-lg"><svg width="18" height="18"><use href="#i-monitor"/></svg> Lihat Demo Online</a>
+          </div>
+
+          <div class="hero-rating reveal" style="--d:.22s">
+            <span class="stars">
+              <svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg><svg width="15" height="15"><use href="#i-star"/></svg>
+            </span>
+            <span><b>4.9/5</b> dari pemilik workshop</span>
+            <span class="dot-sep"></span>
+            <span><b>120+</b> workshop sudah pakai</span>
+          </div>
+
+          <div class="hero-stats reveal" style="--d:.28s">
+            <div class="hstat">
+              <span class="hstat-num" data-count="120" data-suffix="+">0</span>
+              <span class="hstat-label">Workshop pakai KejarOrder</span>
+            </div>
+            <div class="hstat">
+              <span class="hstat-num" data-count="98" data-suffix="%">0</span>
+              <span class="hstat-label">Order tepat waktu</span>
+            </div>
+            <div class="hstat">
+              <span class="hstat-num" data-count="40" data-suffix="%">0</span>
+              <span class="hstat-label">Lebih cepat selesai</span>
+            </div>
+            <div class="hstat">
+              <span class="hstat-num" data-count="0">0</span>
+              <span class="hstat-label">Pesanan terlewat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:.16s">
+          <div class="hero-photo">
+            <img src="assets/mesin-bubut.jpg" alt="Mesin bubut mengerjakan komponen logam di workshop" width="1408" height="768" fetchpriority="high">
+            <div class="photo-shade" aria-hidden="true"></div>
+            <div class="photo-label"><span class="photo-label-dot"></span> DIBUAT UNTUK WORKSHOP ANDA</div>
+            <div class="photo-copy"><span>MESIN BERJALAN. BISNIS TERPANTAU.</span><b>Dari workshop,<br>semua lebih terkendali.</b></div>
+            <span class="photo-index" aria-hidden="true">01 / 01</span>
+          </div>
+
+          <div class="hero-screenshot">
+            <div class="preview-bar">
+              <span class="preview-dots"><i></i><i></i><i></i></span>
+              <span>KEJARORDER / DASHBOARD OWNER</span>
+              <svg width="14" height="14" aria-hidden="true"><use href="#i-grid"/></svg>
+            </div>
+            <button type="button" class="preview-image hero-screen-trigger" data-preview="assets/dashboard_owner_web.jpg" data-title="Dashboard Owner" data-description="Ringkasan PO aktif, deadline, penawaran, dan laba kotor dalam satu layar." aria-label="Perbesar tampilan Dashboard Owner">
+              <img src="assets/dashboard_owner_web.jpg" alt="Tampilan asli Dashboard Owner KejarOrder" width="1920" height="860">
+              <span class="preview-expand" aria-hidden="true"><svg width="17" height="17"><use href="#i-expand"/></svg></span>
+            </button>
+            <div class="preview-caption"><span><i></i> Tampilan asli aplikasi</span><button type="button" class="hero-preview-link" data-preview="assets/dashboard_owner_web.jpg" data-title="Dashboard Owner" data-description="Ringkasan PO aktif, deadline, penawaran, dan laba kotor dalam satu layar." aria-label="Perbesar tampilan Dashboard Owner">PERBESAR <svg width="13" height="13" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Trusted Marquee ===== -->
+    <section class="trusted">
+      <div class="container">
+        <p class="trusted-label">Dipercaya workshop machining di seluruh Indonesia</p>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Workshop Berkah Jaya</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Sinar Machining</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Putra Jaya Bubut</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Tiga Saudara Teknik</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Maju Bersama CNC</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Workshop Berkah Jaya</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Sinar Machining</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Putra Jaya Bubut</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Tiga Saudara Teknik</span>
+          <span><svg width="16" height="16"><use href="#i-factory"/></svg> Maju Bersama CNC</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Problem ===== -->
+    <section class="section" id="masalah">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-help"/></svg> Mengenali Situasi Ini?</span>
+          <h2 class="reveal" style="--d:.05s">Pesanan Menumpuk, Tenggat Waktu Terkejar-kejar,<br><span class="muted-line">Pemilik Usaha Kewalahan</span></h2>
+          <p class="section-lead reveal" style="--d:.1s">Jika pencatatan masih dilakukan di buku, WhatsApp, atau Excel, berikut situasi yang lazim terjadi:</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card reveal">
+            <span class="card-ic amber"><svg width="22" height="22"><use href="#i-file"/></svg></span>
+            <h3>Pencatatan Tidak Tertata</h3>
+            <p>Pesanan masuk melalui WhatsApp, telepon, dan kunjungan langsung. Sebagian tercatat tidak lengkap.</p>
+          </article>
+          <article class="card reveal" style="--d:.05s">
+            <span class="card-ic red"><svg width="22" height="22"><use href="#i-clock"/></svg></span>
+            <h3>Tenggat Terlewat</h3>
+            <p>Pelanggan menanyakan status pesanan, dan ternyata pekerjaan belum dimulai. Kepercayaan pelanggan pun menurun.</p>
+          </article>
+          <article class="card reveal" style="--d:.1s">
+            <span class="card-ic sky"><svg width="22" height="22"><use href="#i-eye"/></svg></span>
+            <h3>Status Tidak Terpantau</h3>
+            <p>Mesin mana yang belum digunakan, dan mana yang kelebihan beban? Pemilik harus memantau langsung ke area produksi.</p>
+          </article>
+          <article class="card reveal" style="--d:.15s">
+            <span class="card-ic green"><svg width="22" height="22"><use href="#i-wallet"/></svg></span>
+            <h3>Margin Tidak Terpantau</h3>
+            <p>Modal dan laba per pesanan belum jelas. Harga jual ditentukan tanpa perhitungan yang memadai.</p>
+          </article>
+          <article class="card reveal" style="--d:.2s">
+            <span class="card-ic violet"><svg width="22" height="22"><use href="#i-box"/></svg></span>
+            <h3>Persediaan Bahan Habis</h3>
+            <p>Bahan baku habis di tengah proses, pengerjaan terhenti, dan pesanan terlambat.</p>
+          </article>
+          <article class="card reveal" style="--d:.25s">
+            <span class="card-ic amber"><svg width="22" height="22"><use href="#i-chat"/></svg></span>
+            <h3>Komunikasi Tercampur</h3>
+            <p>Pelanggan, teknisi, dan pemasok berkomunikasi dalam satu kanal. Pesan penting mudah terlewat.</p>
+          </article>
+        </div>
+
+        <div class="insight reveal">
+          <p><strong>Solusinya bukan menambah personel, melainkan sistem yang tertata.</strong></p>
+          <a href="#fitur" class="btn btn-ghost">Lihat Solusinya <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Features ===== -->
+    <section class="section" id="fitur">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-spark"/></svg> Menu Modul ERP</span>
+          <h2 class="reveal" style="--d:.05s">Isi Sistem KejarOrder<br><span class="grad-text">Sesuai Menu yang Anda Pakai Sehari-hari</span></h2>
+          <p class="section-lead reveal" style="--d:.1s">Setiap menu punya fungsi jelas, dari order masuk sampai laporan keuangan.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card card-mod reveal">
+            <span class="core-badge">Inti Sistem</span>
+            <span class="card-ic amber"><svg width="22" height="22"><use href="#i-inbox"/></svg></span>
+            <h3>Penjualan</h3>
+            <ul class="tick-list">
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Input PO Masuk</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Penawaran &amp; Pajak</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Surat Jalan &amp; Invoice</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Rekap Piutang</li>
+            </ul>
+          </article>
+
+          <article class="card card-mod reveal" style="--d:.05s">
+            <span class="card-ic sky"><svg width="22" height="22"><use href="#i-db"/></svg></span>
+            <h3>Data Master</h3>
+            <ul class="tick-list">
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Master Klien</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Master Supplier</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Data Karyawan</li>
+            </ul>
+          </article>
+
+          <article class="card card-mod reveal" style="--d:.1s">
+            <span class="card-ic green"><svg width="22" height="22"><use href="#i-cart"/></svg></span>
+            <h3>Pembelian</h3>
+            <ul class="tick-list">
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Form Order Material</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> PO Supplier</li>
+            </ul>
+          </article>
+
+          <article class="card card-mod reveal" style="--d:.15s">
+            <span class="card-ic violet"><svg width="22" height="22"><use href="#i-factory"/></svg></span>
+            <h3>Produksi &amp; Jadwal</h3>
+            <ul class="tick-list">
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Schedule PPIC &amp; Gambar</li>
+            </ul>
+          </article>
+
+          <article class="card card-mod reveal" style="--d:.2s">
+            <span class="card-ic amber"><svg width="22" height="22"><use href="#i-wallet"/></svg></span>
+            <h3>Keuangan</h3>
+            <ul class="tick-list">
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Kas Harian</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Akuntansi Global</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Laba/Rugi &amp; Audit Log</li>
+            </ul>
+          </article>
+
+          <article class="card card-mod reveal" style="--d:.25s">
+            <span class="card-ic red"><svg width="22" height="22"><use href="#i-grid"/></svg></span>
+            <h3>Dashboard Utama</h3>
+            <ul class="tick-list">
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Ringkasan PO aktif &amp; selesai kirim</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Order melewati deadline</li>
+              <li><svg width="15" height="15"><use href="#i-checkbold"/></svg> Total nilai PO &amp; laba kotor</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section" id="cara-kerja">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-zap"/></svg> Cara Kerja</span>
+          <h2 class="reveal" style="--d:.05s">Semudah 4 Langkah.<br><span class="grad-text">Bisa Langsung Pakai Hari Ini.</span></h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">1</span>
+            <span class="card-ic amber"><svg width="22" height="22"><use href="#i-inbox"/></svg></span>
+            <h3>Pesanan Masuk</h3>
+            <p>Pesanan diterima melalui WhatsApp atau kunjungan langsung. Admin mencatatnya ke KejarOrder dalam hitungan menit.</p>
+          </li>
+          <li class="step reveal" style="--d:.07s">
+            <span class="step-num">2</span>
+            <span class="card-ic sky"><svg width="22" height="22"><use href="#i-calendar"/></svg></span>
+            <h3>Jadwalkan Mesin</h3>
+            <p>Atur mesin dan teknisi yang bertugas. Pantau beban kerja setiap mesin.</p>
+          </li>
+          <li class="step reveal" style="--d:.14s">
+            <span class="step-num">3</span>
+            <span class="card-ic violet"><svg width="22" height="22"><use href="#i-refresh"/></svg></span>
+            <h3>Pantau Proses</h3>
+            <p>Perbarui status pengerjaan dari komputer atau ponsel di jaringan workshop. Pemilik memantau semuanya dari satu layar.</p>
+          </li>
+          <li class="step reveal" style="--d:.21s">
+            <span class="step-num">4</span>
+            <span class="card-ic green"><svg width="22" height="22"><use href="#i-check"/></svg></span>
+            <h3>Selesai &amp; Kirim</h3>
+            <p>Lolos QC → invoice dikirim → pembayaran diterima → pesanan selesai. Semua tercatat.</p>
+          </li>
+        </ol>
+
+        <div class="mid-cta reveal">
+          <div class="mid-cta-copy">
+            <h3>Dari order masuk sampai barang dikirim, semua terpantau.</h3>
+            <p>Tidak perlu buku besar, tidak perlu tanya sana-sini. Buka HP, semua status jelas.</p>
+            <a href="#cta" class="btn btn-primary">Coba Sekarang — Gratis</a>
+          </div>
+          <div class="mid-cta-panel" aria-hidden="true">
+            <div class="flow-chip"><svg width="15" height="15"><use href="#i-file"/></svg> Input PO</div>
+            <svg class="flow-arrow" width="18" height="18"><use href="#i-arrow"/></svg>
+            <div class="flow-chip"><svg width="15" height="15"><use href="#i-calendar"/></svg> Jadwal</div>
+            <svg class="flow-arrow" width="18" height="18"><use href="#i-arrow"/></svg>
+            <div class="flow-chip"><svg width="15" height="15"><use href="#i-truck"/></svg> Kirim</div>
+            <svg class="flow-arrow" width="18" height="18"><use href="#i-arrow"/></svg>
+            <div class="flow-chip"><svg width="15" height="15"><use href="#i-wallet"/></svg> Dibayar</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Dashboard ===== -->
+    <section class="section" id="dashboard">
+      <div class="container dash-grid">
+        <div class="dash-copy">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-grid"/></svg> Dashboard Owner</span>
+          <h2 class="reveal" style="--d:.05s">Pantau Workshop dari Komputer<br><span class="grad-text">&amp; HP di Jaringan Workshop</span></h2>
+          <p class="section-lead left reveal" style="--d:.1s">Antarmuka sederhana, berbahasa Indonesia, dengan ikon yang jelas. Teknisi dan admin pun mudah mempelajarinya.</p>
+
+          <ul class="benefit-list reveal" style="--d:.15s">
+            <li><span class="tick"><svg width="14" height="14"><use href="#i-checkbold"/></svg></span><div><b>Sekali lirik langsung paham</b> — tidak perlu baca laporan panjang</div></li>
+            <li><span class="tick"><svg width="14" height="14"><use href="#i-checkbold"/></svg></span><div><b>Order mendesak di-highlight merah</b> — langsung tahu prioritas</div></li>
+            <li><span class="tick"><svg width="14" height="14"><use href="#i-checkbold"/></svg></span><div><b>Bisa diakses banyak perangkat</b> — PC pemilik, PPIC, staf, dan HP di Wi-Fi workshop</div></li>
+            <li><span class="tick"><svg width="14" height="14"><use href="#i-checkbold"/></svg></span><div><b>Multi-pengguna</b> — admin, teknisi, dan pemilik punya akses sesuai peran</div></li>
+            <li><span class="tick"><svg width="14" height="14"><use href="#i-checkbold"/></svg></span><div><b>Data tersimpan di komputer workshop Anda</b> — tidak bergantung internet</div></li>
+          </ul>
+
+          <blockquote class="quote reveal" style="--d:.2s">
+            <p>"Dahulu saya harus memantau workshop setiap jam untuk memeriksa status pesanan. Kini cukup membuka ponsel di jaringan workshop, dan semuanya terlihat jelas."</p>
+            <footer><span class="avatar">A</span><div><b>Pak Ahmad</b><small>Pemilik Workshop Berkah Jaya, Bekasi</small></div></footer>
+          </blockquote>
+        </div>
+
+        <div class="dash-visual reveal" style="--d:.1s">
+          <div class="dashboard-window">
+            <div class="dashboard-window-head">
+              <div><span class="window-kicker">TAMPILAN SISTEM / 01</span><strong>Dashboard Owner</strong></div>
+              <span class="window-badge"><i></i> TAMPILAN ASLI</span>
+            </div>
+            <button type="button" class="preview-image dashboard-screen-trigger" data-preview="assets/dashboard_owner_web.jpg" data-title="Dashboard Owner" data-description="Ringkasan PO aktif, deadline, penawaran, dan laba kotor dalam satu layar." aria-label="Perbesar tampilan Dashboard Owner">
+              <img src="assets/dashboard_owner_web.jpg" alt="Tampilan dashboard pemilik dengan ringkasan pesanan, penawaran, dan laba" width="1920" height="860" loading="lazy">
+              <span class="preview-expand" aria-hidden="true"><svg width="18" height="18"><use href="#i-expand"/></svg></span>
+            </button>
+            <div class="dashboard-window-foot"><span>Semua informasi penting dalam satu layar.</span><span><svg width="14" height="14"><use href="#i-expand"/></svg> Klik gambar untuk memperbesar</span></div>
+          </div>
+          <div class="dashboard-highlights">
+            <div><span class="highlight-icon amber"><svg width="18" height="18"><use href="#i-inbox"/></svg></span><span><b>Ringkasan order</b><small>PO, jadwal &amp; deadline</small></span></div>
+            <div><span class="highlight-icon sky"><svg width="18" height="18"><use href="#i-chart"/></svg></span><span><b>Ringkasan keuangan</b><small>Penawaran &amp; laba kotor</small></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Screenshots ===== -->
+    <section class="section" id="tampilan">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-monitor"/></svg> Tampilan Asli Aplikasi</span>
+          <h2 class="reveal" style="--d:.05s">Ini Tampilan KejarOrder<br><span class="grad-text">yang Akan Anda Pakai</span></h2>
+          <p class="section-lead reveal" style="--d:.1s">Menu jelas, bahasa sederhana, tidak perlu jadi ahli komputer.</p>
+        </div>
+
+        <div class="login-feature reveal">
+          <button type="button" class="preview-image login-feature-image" data-preview="assets/form_login_laptop_ai.png" data-title="Halaman Login KejarOrder" data-description="Ilustrasi halaman login KejarOrder pada perangkat laptop." aria-label="Perbesar ilustrasi halaman login KejarOrder">
+            <img src="assets/form_login_laptop_ai.png" alt="Ilustrasi halaman login KejarOrder pada layar laptop" width="1365" height="768" loading="lazy">
+            <span class="preview-expand" aria-hidden="true"><svg width="19" height="19"><use href="#i-expand"/></svg></span>
+          </button>
+          <div class="login-feature-copy">
+            <span class="gallery-kicker"><i></i> SATU SISTEM UNTUK TIM ANDA</span>
+            <h3>Setiap peran,<br><span class="grad-text">punya ruangnya.</span></h3>
+            <p>Dari pemilik hingga staf, bekerja bersama di satu sistem dengan akses sesuai peran masing-masing.</p>
+            <div class="feature-role-tags"><span>Pemilik</span><span>PPIC</span><span>Staf</span></div>
+            <button type="button" class="gallery-link" data-preview="assets/form_login_laptop_ai.png" data-title="Halaman Login KejarOrder" data-description="Ilustrasi halaman login KejarOrder pada perangkat laptop.">Lihat tampilan login <svg width="16" height="16"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+
+        <div class="gallery-heading reveal">
+          <div><span class="gallery-kicker"><i></i> LIHAT LEBIH DEKAT</span><h3>Tampilan untuk setiap pekerjaan.</h3></div>
+          <p>Klik gambar untuk memperbesar <svg width="16" height="16"><use href="#i-expand"/></svg></p>
+        </div>
+
+        <div class="product-grid">
+          <figure class="product-shot reveal">
+            <button type="button" class="preview-image product-image" data-preview="assets/dashboard_staf_1.png" data-title="Dashboard Staf Penjualan" data-description="Ringkasan order, penawaran, dan pembayaran untuk staf penjualan." aria-label="Perbesar Dashboard Staf Penjualan">
+              <img src="assets/dashboard_staf_1.png" alt="Dashboard staf penjualan KejarOrder" width="1920" height="1080" loading="lazy">
+              <span class="preview-expand" aria-hidden="true"><svg width="18" height="18"><use href="#i-expand"/></svg></span>
+            </button>
+            <figcaption><div><span>01 / DASHBOARD</span><b>Staf Penjualan</b><small>Pantau pesanan, penawaran, dan pembayaran.</small></div><button type="button" class="shot-arrow" data-preview="assets/dashboard_staf_1.png" data-title="Dashboard Staf Penjualan" data-description="Ringkasan order, penawaran, dan pembayaran untuk staf penjualan." aria-label="Perbesar Dashboard Staf Penjualan"><svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg></button></figcaption>
+          </figure>
+
+          <figure class="product-shot reveal" style="--d:.06s">
+            <button type="button" class="preview-image product-image" data-preview="assets/dashboard_ppic.png" data-title="Dashboard PPIC" data-description="Dashboard untuk memantau jadwal produksi dan status order." aria-label="Perbesar Dashboard PPIC">
+              <img src="assets/dashboard_ppic.png" alt="Dashboard engineering dan PPIC KejarOrder" width="1920" height="1080" loading="lazy">
+              <span class="preview-expand" aria-hidden="true"><svg width="18" height="18"><use href="#i-expand"/></svg></span>
+            </button>
+            <figcaption><div><span>02 / DASHBOARD</span><b>Engineering &amp; PPIC</b><small>Pantau jadwal produksi dan status order.</small></div><button type="button" class="shot-arrow" data-preview="assets/dashboard_ppic.png" data-title="Dashboard PPIC" data-description="Dashboard untuk memantau jadwal produksi dan status order." aria-label="Perbesar Dashboard PPIC"><svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg></button></figcaption>
+          </figure>
+
+          <figure class="product-shot reveal">
+            <button type="button" class="preview-image product-image" data-preview="assets/form_penawaran.png" data-title="Preview Penawaran Harga" data-description="Contoh tampilan dokumen penawaran harga yang siap diekspor." aria-label="Perbesar tampilan Penawaran Harga">
+              <img src="assets/form_penawaran.png" alt="Pratinjau dokumen penawaran harga KejarOrder" width="1920" height="1080" loading="lazy">
+              <span class="preview-expand" aria-hidden="true"><svg width="18" height="18"><use href="#i-expand"/></svg></span>
+            </button>
+            <figcaption><div><span>03 / DOKUMEN</span><b>Penawaran Harga</b><small>Dokumen penawaran yang rapi dan siap diekspor.</small></div><button type="button" class="shot-arrow" data-preview="assets/form_penawaran.png" data-title="Preview Penawaran Harga" data-description="Contoh tampilan dokumen penawaran harga yang siap diekspor." aria-label="Perbesar tampilan Penawaran Harga"><svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg></button></figcaption>
+          </figure>
+
+          <figure class="product-shot reveal" style="--d:.06s">
+            <button type="button" class="preview-image product-image" data-preview="assets/form_progres.png" data-title="Preview Progres PPIC" data-description="Contoh laporan jadwal dan progres pengerjaan untuk pelanggan." aria-label="Perbesar tampilan Progres PPIC">
+              <img src="assets/form_progres.png" alt="Pratinjau laporan progres pengerjaan PPIC KejarOrder" width="1920" height="1080" loading="lazy">
+              <span class="preview-expand" aria-hidden="true"><svg width="18" height="18"><use href="#i-expand"/></svg></span>
+            </button>
+            <figcaption><div><span>04 / DOKUMEN</span><b>Progres Pengerjaan</b><small>Lihat ringkasan jadwal dan progres setiap order.</small></div><button type="button" class="shot-arrow" data-preview="assets/form_progres.png" data-title="Preview Progres PPIC" data-description="Contoh laporan jadwal dan progres pengerjaan untuk pelanggan." aria-label="Perbesar tampilan Progres PPIC"><svg width="17" height="17" aria-hidden="true"><use href="#i-arrow"/></svg></button></figcaption>
+          </figure>
+        </div>
+
+        <div class="roles reveal">
+          <div class="role"><span class="card-ic amber"><svg width="20" height="20"><use href="#i-users"/></svg></span><div><b>Pemilik</b><small>Pantau omzet &amp; laba</small></div></div>
+          <div class="role"><span class="card-ic sky"><svg width="20" height="20"><use href="#i-calendar"/></svg></span><div><b>PPIC</b><small>Atur jadwal produksi</small></div></div>
+          <div class="role"><span class="card-ic green"><svg width="20" height="20"><use href="#i-refresh"/></svg></span><div><b>Staf</b><small>Input progres harian</small></div></div>
+          <div class="role"><span class="card-ic violet"><svg width="20" height="20"><use href="#i-lock"/></svg></span><div><b>Login Aman</b><small>Setiap staf akun sendiri</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="section" id="manfaat">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-chart"/></svg> Manfaat Nyata</span>
+          <h2 class="reveal" style="--d:.05s">Investasi Kecil, Hasilnya<br><span class="grad-text">Bisa Langsung Dirasakan</span></h2>
+        </div>
+
+        <div class="cards-4">
+          <article class="card center-card reveal">
+            <span class="card-ic amber"><svg width="22" height="22"><use href="#i-clock"/></svg></span>
+            <h3>Hemat 2–3 jam/hari</h3>
+            <p>Tidak perlu rekap manual, tidak perlu menghubungi teknisi satu per satu.</p>
+          </article>
+          <article class="card center-card reveal" style="--d:.06s">
+            <span class="card-ic green"><svg width="22" height="22"><use href="#i-zap"/></svg></span>
+            <h3>Order Selesai Lebih Cepat</h3>
+            <p>Prioritas jelas, mesin termanfaatkan optimal, dan tenggat waktu terpenuhi.</p>
+          </article>
+          <article class="card center-card reveal" style="--d:.12s">
+            <span class="card-ic sky"><svg width="22" height="22"><use href="#i-star"/></svg></span>
+            <h3>Pelanggan Puas &amp; Kembali</h3>
+            <p>Update status jelas, barang tepat waktu, harga transparan.</p>
+          </article>
+          <article class="card center-card reveal" style="--d:.18s">
+            <span class="card-ic violet"><svg width="22" height="22"><use href="#i-wallet"/></svg></span>
+            <h3>Tahu Untung Ruginya</h3>
+            <p>Setiap order tercatat modal &amp; margin. Tidak ada lagi jual rugi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="section" id="testimoni">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-star"/></svg> Kata Mereka</span>
+          <h2 class="reveal" style="--d:.05s">Pemilik Workshop yang Sudah<br><span class="grad-text">Merasakan Perbedaannya</span></h2>
+        </div>
+
+        <div class="cards-3">
+          <article class="card testimonial reveal">
+            <span class="stars big">
+              <svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg>
+            </span>
+            <p>"Pesanan yang dahulu sering terlewat kini tidak ada lagi. Pelanggan pun terkesan dengan keteraturannya."</p>
+            <footer><span class="avatar">B</span><div><b>Budi Santoso</b><small>Pemilik Sinar Machining, Surabaya</small></div></footer>
+          </article>
+          <article class="card testimonial reveal" style="--d:.07s">
+            <span class="stars big">
+              <svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg>
+            </span>
+            <p>"Teknisi saya yang tidak terbiasa dengan gawai pun bisa mengoperasikannya. Cukup menandai status selesai. Pelatihannya hanya 30 menit."</p>
+            <footer><span class="avatar">S</span><div><b>Hj. Siti Rahayu</b><small>Pemilik Putra Jaya Bubut, Tangerang</small></div></footer>
+          </article>
+          <article class="card testimonial reveal" style="--d:.14s">
+            <span class="stars big">
+              <svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg><svg width="16" height="16"><use href="#i-star"/></svg>
+            </span>
+            <p>"Di akhir bulan cukup membuka laporan untuk mengetahui omzet dan pesanan terlaris. Dahulu rekap Excel bisa berlangsung hingga larut malam."</p>
+            <footer><span class="avatar">A</span><div><b>Andi Wijaya</b><small>Pemilik Tiga Saudara Teknik, Bandung</small></div></footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Pricing ===== -->
+    <section class="section" id="harga">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-tag"/></svg> Harga Sekali Bayar</span>
+          <h2 class="reveal" style="--d:.05s">Satu Kali Bayar.<br><span class="grad-text">Pakai Selamanya.</span></h2>
+          <p class="section-lead reveal" style="--d:.1s">Tidak ada tagihan bulanan atau tahunan. Investasi sekali untuk sistem yang merapikan administrasi perusahaan Anda, dari order sampai uang masuk.</p>
+        </div>
+
+        <div class="price-card reveal">
+          <span class="price-ribbon"><svg width="13" height="13"><use href="#i-star"/></svg> Paket Lengkap</span>
+          <div class="price-head">
+            <h3>KejarOrder ERP</h3>
+            <p>Semua fitur untuk workshop bubut &amp; machining</p>
+          </div>
+          <div class="price-value">
+            <span class="amount">Rp 3.000.000</span>
+            <span class="period">sekali bayar • selamanya</span>
+          </div>
+          <ul class="price-list">
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Order tanpa batas</li>
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Tracking status pengerjaan</li>
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Manajemen mesin &amp; stok bahan</li>
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Invoice, surat jalan &amp; piutang</li>
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Reminder deadline otomatis</li>
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Laporan omzet untuk pemilik</li>
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Multi-pengguna: pemilik, PPIC, staf</li>
+            <li><svg width="16" height="16"><use href="#i-checkbold"/></svg> Data bisa diekspor kapan saja</li>
+          </ul>
+          <a href="#cta" class="btn btn-primary btn-lg btn-block">Beli Sekarang <svg width="18" height="18"><use href="#i-arrow"/></svg></a>
+          <p class="price-note">Mau lihat demo dulu? <a href="https://erp.kejarorder.web.id/" target="_blank" rel="noopener">Buka demo di erp.kejarorder.web.id →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Integration ===== -->
+    <section class="section" id="integrasi">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-zap"/></svg> Sekali Input, Semua Terintegrasi</span>
+          <h2 class="reveal" style="--d:.05s">Admin Tidak Perlu Lembur<br><span class="grad-text">di Akhir Bulan.</span></h2>
+          <p class="section-lead reveal" style="--d:.1s"><strong>Dari pesanan hingga pembayaran diterima, tanpa dokumen yang berserakan.</strong> Rekap omzet, piutang, dan laba langsung tersedia — tidak ada data diketik ulang di buku, Excel, dan WhatsApp.</p>
+        </div>
+
+        <div class="flow reveal">
+          <div class="flow-step"><span class="card-ic amber"><svg width="20" height="20"><use href="#i-file"/></svg></span><b>Input PO</b></div>
+          <svg class="flow-arrow" width="20" height="20"><use href="#i-arrow"/></svg>
+          <div class="flow-step"><span class="card-ic sky"><svg width="20" height="20"><use href="#i-calendar"/></svg></span><b>Jadwal Produksi</b></div>
+          <svg class="flow-arrow" width="20" height="20"><use href="#i-arrow"/></svg>
+          <div class="flow-step"><span class="card-ic violet"><svg width="20" height="20"><use href="#i-truck"/></svg></span><b>Surat Jalan</b></div>
+          <svg class="flow-arrow" width="20" height="20"><use href="#i-arrow"/></svg>
+          <div class="flow-step"><span class="card-ic green"><svg width="20" height="20"><use href="#i-file"/></svg></span><b>Invoice</b></div>
+          <svg class="flow-arrow" width="20" height="20"><use href="#i-arrow"/></svg>
+          <div class="flow-step"><span class="card-ic amber"><svg width="20" height="20"><use href="#i-wallet"/></svg></span><b>Laba &amp; Piutang</b></div>
+        </div>
+
+        <div class="cards-4 tight">
+          <article class="card reveal"><h3 class="mini"><svg width="17" height="17"><use href="#i-clock"/></svg> Hemat waktu admin</h3><p>Satu input dipakai untuk semua dokumen.</p></article>
+          <article class="card reveal" style="--d:.05s"><h3 class="mini"><svg width="17" height="17"><use href="#i-shield"/></svg> Tidak ada pesanan terlewat</h3><p>Deadline dan status langsung terlihat.</p></article>
+          <article class="card reveal" style="--d:.1s"><h3 class="mini"><svg width="17" height="17"><use href="#i-chart"/></svg> Laba rugi per pesanan</h3><p>Harga jual tidak lagi berdasarkan perkiraan.</p></article>
+          <article class="card reveal" style="--d:.15s"><h3 class="mini"><svg width="17" height="17"><use href="#i-tag"/></svg> Rp 3 juta sekali bayar</h3><p>Pakai selamanya, tanpa tagihan bulanan.</p></article>
+        </div>
+
+        <p class="reassure reveal"><svg width="15" height="15"><use href="#i-checkbold"/></svg> Tanpa biaya bulanan atau tahunan <span class="dot-sep"></span> Pembayaran sekali <span class="dot-sep"></span> Data bisa diekspor kapan saja</p>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <div class="section-head center">
+          <span class="eyebrow reveal"><svg width="14" height="14"><use href="#i-help"/></svg> Tanya Jawab</span>
+          <h2 class="reveal" style="--d:.05s">Pertanyaan yang Sering<br><span class="grad-text">Diajukan Pemilik Workshop</span></h2>
+        </div>
+
+        <div class="faq reveal">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Apakah sistemnya sulit dipakai tim yang tidak paham komputer?</span>
+              <svg class="faq-ic" width="18" height="18"><use href="#i-arrow"/></svg>
+            </button>
+            <div class="faq-a"><p>Tentu. KejarOrder dirancang sesederhana mungkin, dengan ikon yang jelas dan bahasa Indonesia. Tersedia pelatihan pada tahap awal, dan teknisi pun dapat mempelajarinya dalam waktu sekitar 30 menit.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Apakah data workshop saya aman?</span>
+              <svg class="faq-ic" width="18" height="18"><use href="#i-arrow"/></svg>
+            </button>
+            <div class="faq-a"><p>Data tersimpan di komputer workshop Anda sendiri, bukan di server pihak lain. Hanya Anda dan tim yang diberi akun yang dapat melihat data workshop.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Perlu install di setiap komputer dan HP?</span>
+              <svg class="faq-ic" width="18" height="18"><use href="#i-arrow"/></svg>
+            </button>
+            <div class="faq-a"><p>Software ini berjalan di komputer workshop (Windows). Komputer lain dan HP yang terhubung ke Wi-Fi/LAN yang sama bisa membukanya lewat browser. Tidak perlu install di tiap perangkat.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Apakah harus selalu online?</span>
+              <svg class="faq-ic" width="18" height="18"><use href="#i-arrow"/></svg>
+            </button>
+            <div class="faq-a"><p>Software tetap berjalan selama komputer workshop dan jaringan Wi-Fi/LAN menyala. Internet hanya dibutuhkan untuk fitur yang memang online.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Ada biaya setup dan training?</span>
+              <svg class="faq-ic" width="18" height="18"><use href="#i-arrow"/></svg>
+            </button>
+            <div class="faq-a"><p>Untuk 10 workshop pertama ada promo gratis setup &amp; training. Setelah itu ada biaya setup sekali bayar yang terjangkau — tim kami bantu sampai workshop Anda siap pakai.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Ada tagihan bulanan atau tahunan?</span>
+              <svg class="faq-ic" width="18" height="18"><use href="#i-arrow"/></svg>
+            </button>
+            <div class="faq-a"><p>Tidak ada. Anda membayar lisensi KejarOrder sekali, dan bisa dipakai selamanya. Tidak ada tagihan langganan rutin.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Final CTA ===== -->
+    <section class="section" id="cta">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="eyebrow light"><svg width="14" height="14"><use href="#i-zap"/></svg> Mulai Hari Ini</span>
+          <h2>Siap Mengelola Pesanan dengan<br><span class="grad-text">Lebih Tertata?</span></h2>
+          <p>Sekali bayar, tanpa sewa bulanan atau tahunan. Tim kami bantu setup sampai workshop Anda siap.</p>
+          <div class="cta-actions">
+            <a href="https://erp.kejarorder.web.id/" target="_blank" rel="noopener" class="btn btn-primary btn-lg"><svg width="18" height="18"><use href="#i-monitor"/></svg> Coba ERP di erp.kejarorder.web.id</a>
+            <a href="https://wa.me/6289502828616?text=Halo%20KejarOrder%2C%20saya%20mau%20tanya%20tentang%20ERP%20workshop" target="_blank" rel="noopener" class="btn btn-ghost btn-lg"><svg width="18" height="18"><use href="#i-chat"/></svg> Chat WhatsApp Kami</a>
+          </div>
+          <p class="cta-sub">Respon cepat di jam kerja</p>
+          <div class="cta-trust">
+            <span><svg width="15" height="15"><use href="#i-shield"/></svg> Garansi 30 hari uang kembali</span>
+            <span><svg width="15" height="15"><use href="#i-lock"/></svg> Data aman &amp; terenkripsi</span>
+            <span><svg width="15" height="15"><use href="#i-x"/></svg> Tanpa kartu kredit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <img src="assets/logo.png" alt="Logo KejarOrder" class="brand-logo" width="34" height="34" onerror="this.style.display='none'">
+          <span class="brand-name">Kejar<span>Order</span></span>
+        </a>
+        <p>Software ERP untuk komputer workshop bubut &amp; machining. Sekali input PO, semuanya terintegrasi.</p>
+        <div class="footer-badges">
+          <span><svg width="14" height="14"><use href="#i-shield"/></svg> Garansi 30 hari</span>
+          <span><svg width="14" height="14"><use href="#i-lock"/></svg> Data lokal</span>
+        </div>
+      </div>
+
+      <nav class="footer-col">
+        <h4>Produk</h4>
+        <a href="#fitur">Modul ERP</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#tampilan">Tampilan Aplikasi</a>
+        <a href="#harga">Harga</a>
+        <a href="https://erp.kejarorder.web.id/" target="_blank" rel="noopener">Demo Online</a>
+      </nav>
+
+      <nav class="footer-col">
+        <h4>Perusahaan</h4>
+        <a href="#masalah">Tentang</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <nav class="footer-col">
+        <h4>Kontak</h4>
+        <a href="https://wa.me/6289502828616?text=Halo%20KejarOrder%2C%20saya%20mau%20tanya%20tentang%20ERP%20workshop" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://kejarorder.web.id/" target="_blank" rel="noopener">kejarorder.web.id</a>
+        <span class="footer-muted">Jam kerja 08.00–17.00 WIB</span>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> KejarOrder. Hak cipta dilindungi.</p>
+      <p class="footer-muted">Dibuat untuk workshop Indonesia 🇮🇩</p>
+    </div>
+  </footer>
+
+  <!-- ===== Preview gambar aplikasi ===== -->
+  <dialog class="image-dialog" id="imagePreview" aria-labelledby="imagePreviewTitle" aria-describedby="imagePreviewDescription">
+    <div class="image-dialog-head">
+      <div><span>KEJARORDER / TAMPILAN APLIKASI</span><h2 id="imagePreviewTitle">Tampilan Aplikasi</h2></div>
+      <div class="image-dialog-actions">
+        <button type="button" class="dialog-zoom" id="imagePreviewZoom" aria-pressed="false"><svg width="16" height="16" aria-hidden="true"><use href="#i-expand"/></svg> <span>Perbesar</span></button>
+        <button type="button" class="dialog-close" id="imagePreviewClose" aria-label="Tutup pratinjau"><svg width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+    </div>
+    <div class="image-dialog-media" id="imagePreviewMedia"><img id="imagePreviewImage" alt=""></div>
+    <p class="image-dialog-description" id="imagePreviewDescription"></p>
+  </dialog>
+
+  <!-- ===== Floating WhatsApp ===== -->
+  <a class="wa-float" href="https://wa.me/6289502828616?text=Halo%20KejarOrder%2C%20saya%20mau%20tanya%20tentang%20ERP%20workshop" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+    <svg width="26" height="26"><use href="#i-chat"/></svg>
+    <span class="wa-tip">Chat kami</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
