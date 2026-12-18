@@ -238,7 +238,7 @@ button { font-family: inherit; cursor: pointer; }
   border-left: 1px solid var(--border-strong);
   transform: translateY(1px);
 }
-
+.brand-tagline::first-letter { text-transform: uppercase; }
 
 .nav-links { display: flex; align-items: center; gap: 6px; }
 .nav-links > a:not(.btn) {
@@ -1305,7 +1305,7 @@ h3.mini svg { color: var(--accent); }
   .nav-links.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
   .nav-links > a:not(.btn) { padding: 13px 14px; font-size: 1rem; }
   .nav-toggle { display: inline-flex; }
-  .brand-tagline { display: none; }
+  .brand-tagline { font-size: 0.6rem; max-width: 88px; padding-left: 9px; margin-left: 0; line-height: 1.2; }
 
   .cards-3 { grid-template-columns: 1fr; }
   .section { padding: 72px 0; }
@@ -1313,6 +1313,10 @@ h3.mini svg { color: var(--accent); }
 
 @media (max-width: 640px) {
   .container { width: min(1180px, 100% - 32px); }
+
+  .brand-name { font-size: 1.05rem; }
+  .brand-logo { width: 34px; height: 32px; }
+  .brand-tagline { font-size: 0.58rem; max-width: 76px; }
 
   .hero { padding-top: calc(var(--nav-h) + 40px); }
   .hero h1 { font-size: 2.05rem; }
@@ -1914,26 +1918,3 @@ h3.mini svg { color: var(--accent); }
   .image-dialog-media { padding: 12px; max-height: 56vh; }
   .image-dialog.zoomed .image-dialog-media img { width: 220%; }
 }
-
-/* ===== Keyword band (SEO-visible chips) ===== */
-.keyword-band {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 26px 20px;
-  max-width: 1120px;
-  margin: 0 auto;
-  font-size: 0.9rem;
-}
-.keyword-band > span { color: var(--muted-2); font-weight: 600; margin-right: 4px; }
-.keyword-band a {
-  padding: 7px 14px;
-  border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(255, 255, 255, 0.03);
-  color: var(--muted);
-  transition: color .2s, border-color .2s, background .2s;
-}
-.keyword-band a:hover { color: var(--text); border-color: rgba(255, 138, 31, 0.5); background: rgba(255, 138, 31, 0.08); }
